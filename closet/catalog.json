@@ -1,0 +1,5844 @@
+{
+ "ankle_booties_01": {
+  "file": "closet/09_shoes/ankle_booties/ankle_booties_01.jpg",
+  "category": "shoes",
+  "item": "ankle_booties",
+  "occasions": [
+   "fall",
+   "winter",
+   "work"
+  ],
+  "name": "black chunky heeled chelsea boots",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "faux leather with elastic side panels and a lugged rubber sole",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "edgy",
+   "casual",
+   "90s-inspired",
+   "urban"
+  ],
+  "pairs_well_with": "Goes with skinny or straight-leg jeans, black tights with a mini skirt or slip dress, and a leather jacket or oversized wool coat."
+ },
+ "athletic_running_shorts_01": {
+  "file": "closet/05_shorts/athletic_running_shorts/athletic_running_shorts_01.jpg",
+  "category": "shorts",
+  "item": "athletic_running_shorts",
+  "occasions": [
+   "gym",
+   "running"
+  ],
+  "name": "black Nike running shorts with white trim",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "pattern": "solid with contrast piping",
+  "material": "lightweight woven polyester with mesh side panels",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "sporty",
+   "athletic",
+   "casual"
+  ],
+  "pairs_well_with": "Goes with a sports bra or fitted tank and running shoes for workouts, or an oversized tee or sweatshirt for errands."
+ },
+ "athletic_running_shorts_02": {
+  "file": "closet/05_shorts/athletic_running_shorts/athletic_running_shorts_02.jpg",
+  "category": "shorts",
+  "item": "athletic_running_shorts",
+  "occasions": [
+   "gym",
+   "running"
+  ],
+  "name": "black Nike running shorts with white trim",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "pattern": "solid with contrast piping",
+  "material": "lightweight woven polyester",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "sporty",
+   "athletic",
+   "retro",
+   "casual"
+  ],
+  "pairs_well_with": "Goes with a fitted white or black tank, a sports bra, and running sneakers, or an oversized crewneck sweatshirt for errands."
+ },
+ "backpack_01": {
+  "file": "closet/11_bags/backpack/backpack_01.jpg",
+  "category": "bags",
+  "item": "backpack",
+  "occasions": [
+   "commute",
+   "travel"
+  ],
+  "name": "black caviar leather Chanel backpack",
+  "colors": [
+   "black",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "pebbled caviar leather",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "vintage",
+   "luxe",
+   "classic",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with straight-leg jeans and a blazer, a little black dress, or a simple tee with gold jewelry to echo the hardware."
+ },
+ "ballet_flats_01": {
+  "file": "closet/09_shoes/ballet_flats/ballet_flats_01.jpg",
+  "category": "shoes",
+  "item": "ballet_flats",
+  "occasions": [
+   "work",
+   "essentials"
+  ],
+  "name": "black bow ballet flats",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "faux suede",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "classic",
+   "feminine",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes easily with cropped straight-leg jeans, slim ankle trousers, or a simple midi skirt or dress."
+ },
+ "baseball_cap_01": {
+  "file": "closet/10_hats/baseball_cap/baseball_cap_01.jpg",
+  "category": "hats",
+  "item": "baseball_cap",
+  "occasions": [
+   "casual",
+   "gym"
+  ],
+  "name": "dusty pink 'FriYAY' baseball cap",
+  "colors": [
+   "dusty pink",
+   "black"
+  ],
+  "pattern": "solid with 'FriYAY' text embroidery",
+  "material": "cotton twill",
+  "formality": 1,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "playful",
+   "sporty",
+   "casual"
+  ],
+  "pairs_well_with": "Goes with a white tee, light wash jeans and sneakers, or a relaxed grey sweatshirt and leggings for weekend errands."
+ },
+ "beach_cover_up_01": {
+  "file": "closet/07_activewear/beach_cover_up/beach_cover_up_01.jpg",
+  "category": "activewear",
+  "item": "beach_cover_up",
+  "occasions": [
+   "beach",
+   "vacation"
+  ],
+  "name": "white drawstring beach cover-up",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "lightweight viscose jersey",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "summer"
+  ],
+  "style": [
+   "beachy",
+   "relaxed",
+   "feminine",
+   "minimal"
+  ],
+  "pairs_well_with": "Throw it over a bikini or one-piece with flat leather sandals, a straw tote and oversized sunglasses."
+ },
+ "beanie_01": {
+  "file": "closet/10_hats/beanie/beanie_01.jpg",
+  "category": "hats",
+  "item": "beanie",
+  "occasions": [
+   "winter"
+  ],
+  "name": "black ribbed slouchy beanie",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "cashmere knit",
+  "formality": 2,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "casual",
+   "relaxed",
+   "edgy"
+  ],
+  "pairs_well_with": "Goes with a wool coat or leather jacket, straight-leg jeans and ankle boots for an easy cold-weather city look."
+ },
+ "beanie_02": {
+  "file": "closet/10_hats/beanie/beanie_02.jpg",
+  "category": "hats",
+  "item": "beanie",
+  "occasions": [
+   "winter"
+  ],
+  "name": "burgundy ribbed cuffed beanie",
+  "colors": [
+   "burgundy"
+  ],
+  "pattern": "solid",
+  "material": "acrylic rib knit",
+  "formality": 2,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "casual",
+   "sporty",
+   "minimal",
+   "streetwear"
+  ],
+  "pairs_well_with": "Goes well with a black puffer or camel wool coat, straight-leg jeans and chunky boots or sneakers."
+ },
+ "belt_01": {
+  "file": "closet/12_accessories/belt/belt_01.jpg",
+  "category": "accessories",
+  "item": "belt",
+  "occasions": [
+   "work",
+   "essentials"
+  ],
+  "name": "wide black suede belt with round gold buckle",
+  "colors": [
+   "black",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "suede with leather lining",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "bohemian",
+   "70s-inspired",
+   "statement",
+   "polished"
+  ],
+  "pairs_well_with": "Cinch it over a flowy midi dress, an oversized blazer or a long knit, or wear it with high-waisted jeans and a tucked-in blouse."
+ },
+ "belt_02": {
+  "file": "closet/12_accessories/belt/belt_02.jpg",
+  "category": "accessories",
+  "item": "belt",
+  "occasions": [
+   "work",
+   "essentials"
+  ],
+  "name": "cognac brown leather belt",
+  "colors": [
+   "cognac brown",
+   "dark brown",
+   "brushed gold"
+  ],
+  "pattern": "solid",
+  "material": "leather",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "vintage",
+   "classic",
+   "minimal"
+  ],
+  "pairs_well_with": "Works with straight-leg jeans and a tucked-in white tee, or cinched over a knit dress or tailored trousers with brown boots or loafers."
+ },
+ "beret_01": {
+  "file": "closet/10_hats/beret/beret_01.jpg",
+  "category": "hats",
+  "item": "beret",
+  "occasions": [
+   "fall",
+   "date_night"
+  ],
+  "name": "black wool beret",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "wool felt",
+  "formality": 3,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "parisian",
+   "classic",
+   "minimal",
+   "chic"
+  ],
+  "pairs_well_with": "Goes well with a camel or black wool coat, a breton stripe top, straight-leg jeans and ankle boots or loafers."
+ },
+ "bikini_01": {
+  "file": "closet/07_activewear/bikini/bikini_01.jpg",
+  "category": "activewear",
+  "item": "bikini",
+  "occasions": [
+   "beach",
+   "summer"
+  ],
+  "name": "black triangle bikini top with nude straps",
+  "colors": [
+   "black",
+   "peachy nude"
+  ],
+  "pattern": "solid",
+  "material": "nylon-spandex swim fabric",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "sporty",
+   "modern"
+  ],
+  "pairs_well_with": "Goes with matching black bikini bottoms, high-waisted denim shorts, or a breezy linen shirt worn open as a cover-up."
+ },
+ "bikini_02": {
+  "file": "closet/07_activewear/bikini/bikini_02.jpg",
+  "category": "activewear",
+  "item": "bikini",
+  "occasions": [
+   "beach",
+   "summer"
+  ],
+  "name": "neon peach wrap bikini top",
+  "colors": [
+   "bright peach orange",
+   "pale peach"
+  ],
+  "pattern": "solid",
+  "material": "nylon-spandex swim fabric",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "summer"
+  ],
+  "style": [
+   "beachy",
+   "sporty",
+   "playful",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes with matching or white bikini bottoms, or worn as a crop top with high-waisted denim shorts or a breezy linen skirt."
+ },
+ "black_pumps_01": {
+  "file": "closet/09_shoes/black_pumps/black_pumps_01.jpg",
+  "category": "shoes",
+  "item": "black_pumps",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "black suede pointed-toe pumps with rose gold heel",
+  "colors": [
+   "black",
+   "rose gold"
+  ],
+  "pattern": "solid",
+  "material": "suede with metallic stiletto heel",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "glamorous",
+   "sleek",
+   "feminine",
+   "edgy"
+  ],
+  "pairs_well_with": "Goes with a little black dress, a satin midi skirt, or tailored cropped trousers, especially with rose gold jewelry to echo the heel."
+ },
+ "black_skinny_jeans_01": {
+  "file": "closet/02_pants/black_skinny_jeans/black_skinny_jeans_01.jpg",
+  "category": "pants",
+  "item": "black_skinny_jeans",
+  "occasions": [
+   "casual",
+   "date_night"
+  ],
+  "name": "black high-waisted skinny jeans",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "edgy",
+   "sleek"
+  ],
+  "pairs_well_with": "Goes with oversized knits, a simple tank and leather jacket, or a long coat with ankle boots."
+ },
+ "black_skinny_jeans_02": {
+  "file": "closet/02_pants/black_skinny_jeans/black_skinny_jeans_02.jpg",
+  "category": "pants",
+  "item": "black_skinny_jeans",
+  "occasions": [
+   "casual",
+   "date_night"
+  ],
+  "name": "black skinny jeans",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "edgy",
+   "classic"
+  ],
+  "pairs_well_with": "Goes with oversized knits, a leather jacket, or a crisp white tee with ankle boots."
+ },
+ "black_tee_01": {
+  "file": "closet/01_tops/black_tee/black_tee_01.jpg",
+  "category": "tops",
+  "item": "black_tee",
+  "occasions": [
+   "essentials",
+   "casual"
+  ],
+  "name": "black textured velvet cropped long sleeve top",
+  "colors": [
+   "black"
+  ],
+  "pattern": "tonal geometric burnout texture",
+  "material": "stretch burnout velvet (likely polyester blend)",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "edgy",
+   "sleek",
+   "going-out",
+   "90s"
+  ],
+  "pairs_well_with": "Works with high-waisted jeans, a satin midi skirt, or black leather trousers and ankle boots for a night out."
+ },
+ "black_tee_02": {
+  "file": "closet/01_tops/black_tee/black_tee_02.jpg",
+  "category": "tops",
+  "item": "black_tee",
+  "occasions": [
+   "essentials",
+   "casual"
+  ],
+  "name": "black long sleeve cropped tee",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "cotton jersey with stretch",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "casual",
+   "sleek"
+  ],
+  "pairs_well_with": "Goes with high-waisted jeans, wide-leg trousers or a midi skirt, and layers easily under a blazer or leather jacket."
+ },
+ "black_tee_03": {
+  "file": "closet/01_tops/black_tee/black_tee_03.jpg",
+  "category": "tops",
+  "item": "black_tee",
+  "occasions": [
+   "essentials",
+   "casual"
+  ],
+  "name": "black distressed cropped tee",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "slub cotton jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "edgy",
+   "minimal",
+   "casual",
+   "grunge"
+  ],
+  "pairs_well_with": "Goes well with high-waisted jeans, a slip skirt or leather pants, and layers easily under a blazer or moto jacket."
+ },
+ "black_tee_04": {
+  "file": "closet/01_tops/black_tee/black_tee_04.jpg",
+  "category": "tops",
+  "item": "black_tee",
+  "occasions": [
+   "essentials",
+   "casual"
+  ],
+  "name": "black laser-cut scalloped hem tee",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid with laser-cut openwork hem",
+  "material": "polyester crepe or chiffon",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "feminine",
+   "romantic",
+   "minimal"
+  ],
+  "pairs_well_with": "Wear it untucked over high-waisted skinny jeans, tailored shorts or a slim skirt so the cutout hem stays visible."
+ },
+ "blazer_01": {
+  "file": "closet/06_coats_jackets/blazer/blazer_01.jpg",
+  "category": "coats_jackets",
+  "item": "blazer",
+  "occasions": [
+   "work",
+   "essentials"
+  ],
+  "name": "grey chambray tuxedo blazer",
+  "colors": [
+   "heather grey",
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "cotton-blend chambray with black contrast shawl lapel",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "tailored",
+   "menswear-inspired",
+   "edgy",
+   "polished"
+  ],
+  "pairs_well_with": "Wear it over a simple white tee or black silk camisole with slim black trousers or dark skinny jeans and pointed heels."
+ },
+ "blazer_02": {
+  "file": "closet/06_coats_jackets/blazer/blazer_02.jpg",
+  "category": "coats_jackets",
+  "item": "blazer",
+  "occasions": [
+   "work",
+   "essentials"
+  ],
+  "name": "black collarless open-front blazer",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "polyester-viscose suiting blend",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "tailored",
+   "modern",
+   "polished"
+  ],
+  "pairs_well_with": "Layer it over a silk cami or fitted tee with slim trousers, dark jeans, or a sheath dress and pointed heels."
+ },
+ "block_heel_sandals_01": {
+  "file": "closet/09_shoes/block_heel_sandals/block_heel_sandals_01.jpg",
+  "category": "shoes",
+  "item": "block_heel_sandals",
+  "occasions": [
+   "brunch",
+   "work",
+   "summer"
+  ],
+  "name": "black leather block heel sandals",
+  "colors": [
+   "black",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "smooth leather with a wood-grain stacked block heel",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with slip dresses, midi skirts, wide-leg linen trousers or cropped straight jeans, with gold jewelry to echo the buckle."
+ },
+ "bodycon_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/bodycon_dress/bodycon_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "bodycon_dress",
+  "occasions": [
+   "going_out",
+   "date_night"
+  ],
+  "name": "olive green strappy bodycon dress",
+  "colors": [
+   "olive green"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton jersey",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "fitted"
+  ],
+  "pairs_well_with": "Works with strappy heels and gold jewelry for a night out, or white sneakers and an oversized denim or leather jacket by day."
+ },
+ "bodysuit_01": {
+  "file": "closet/01_tops/bodysuit/bodysuit_01.jpg",
+  "category": "tops",
+  "item": "bodysuit",
+  "occasions": [
+   "date_night",
+   "casual"
+  ],
+  "name": "ivory cowl neck long sleeve bodysuit",
+  "colors": [
+   "ivory",
+   "off-white"
+  ],
+  "pattern": "solid",
+  "material": "stretch jersey (likely viscose or modal blend)",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "classic"
+  ],
+  "pairs_well_with": "Tucks smoothly under high-waisted jeans, tailored trousers or a midi skirt, and layers neatly beneath a blazer or wool coat."
+ },
+ "bodysuit_02": {
+  "file": "closet/01_tops/bodysuit/bodysuit_02.jpg",
+  "category": "tops",
+  "item": "bodysuit",
+  "occasions": [
+   "date_night",
+   "casual"
+  ],
+  "name": "black short-sleeve bodysuit",
+  "colors": [
+   "black",
+   "charcoal grey"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton jersey",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "casual"
+  ],
+  "pairs_well_with": "Tucks smoothly into high-waisted jeans, tailored trousers or a midi skirt, and layers easily under a blazer or leather jacket."
+ },
+ "bow_tie_blouse_01": {
+  "file": "closet/01_tops/bow_tie_blouse/bow_tie_blouse_01.jpg",
+  "category": "tops",
+  "item": "bow_tie_blouse",
+  "occasions": [
+   "work"
+  ],
+  "name": "ivory tie-neck blouse",
+  "colors": [
+   "ivory"
+  ],
+  "pattern": "solid",
+  "material": "lightweight cotton",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "romantic",
+   "feminine",
+   "polished",
+   "vintage-inspired"
+  ],
+  "pairs_well_with": "Tuck it into high-waisted tailored trousers or a pencil skirt for the office, or soften it with dark straight-leg jeans and loafers."
+ },
+ "bow_tie_blouse_02": {
+  "file": "closet/01_tops/bow_tie_blouse/bow_tie_blouse_02.jpg",
+  "category": "tops",
+  "item": "bow_tie_blouse",
+  "occasions": [
+   "work"
+  ],
+  "name": "white blouse with black neck bow",
+  "colors": [
+   "white",
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "polyester crepe",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "preppy",
+   "feminine",
+   "polished",
+   "classic"
+  ],
+  "pairs_well_with": "Tuck it into high-waisted black trousers, a pleated mini skirt, or dark straight-leg jeans with loafers."
+ },
+ "boyfriend_mom_jeans_01": {
+  "file": "closet/02_pants/boyfriend_mom_jeans/boyfriend_mom_jeans_01.jpg",
+  "category": "pants",
+  "item": "boyfriend_mom_jeans",
+  "occasions": [
+   "casual",
+   "weekend"
+  ],
+  "name": "light wash mom jeans",
+  "colors": [
+   "light wash denim"
+  ],
+  "pattern": "solid",
+  "material": "cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "casual",
+   "vintage-inspired",
+   "relaxed",
+   "classic"
+  ],
+  "pairs_well_with": "Goes with a tucked-in fitted tee or cropped knit, plus white sneakers or ankle boots to show off the rolled cuffs."
+ },
+ "boyfriend_mom_jeans_02": {
+  "file": "closet/02_pants/boyfriend_mom_jeans/boyfriend_mom_jeans_02.jpg",
+  "category": "pants",
+  "item": "boyfriend_mom_jeans",
+  "occasions": [
+   "casual",
+   "weekend"
+  ],
+  "name": "light acid wash mom jeans",
+  "colors": [
+   "light wash denim",
+   "pale blue"
+  ],
+  "pattern": "acid wash",
+  "material": "cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "casual",
+   "vintage-inspired",
+   "relaxed",
+   "90s"
+  ],
+  "pairs_well_with": "Goes well with a fitted tank or tucked-in tee, white sneakers or ankle boots, and an oversized blazer or leather jacket."
+ },
+ "bracelets_01": {
+  "file": "closet/12_accessories/bracelets/bracelets_01.jpg",
+  "category": "accessories",
+  "item": "bracelets",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "gold pav\u00e9 anchor-link bracelet",
+  "colors": [
+   "yellow gold",
+   "clear diamond"
+  ],
+  "pattern": "solid",
+  "material": "yellow gold with pav\u00e9 diamonds",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "luxe",
+   "polished",
+   "modern",
+   "edgy"
+  ],
+  "pairs_well_with": "Stacks nicely with other fine gold bracelets or a watch, and dresses up anything from a white tee and jeans to a black slip dress."
+ },
+ "bracelets_02": {
+  "file": "closet/12_accessories/bracelets/bracelets_02.jpg",
+  "category": "accessories",
+  "item": "bracelets",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "gold ball-end cuff bracelet",
+  "colors": [
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "polished gold-tone metal",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "modern",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with a little black dress, a crisp white shirt or a simple knit, worn alone or stacked with other slim gold bangles."
+ },
+ "breton_striped_top_01": {
+  "file": "closet/01_tops/breton_striped_top/breton_striped_top_01.jpg",
+  "category": "tops",
+  "item": "breton_striped_top",
+  "occasions": [
+   "casual",
+   "essentials"
+  ],
+  "name": "navy and white striped boatneck tee",
+  "colors": [
+   "white",
+   "navy"
+  ],
+  "pattern": "breton stripe",
+  "material": "cotton jersey",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "classic",
+   "french-girl",
+   "casual",
+   "preppy"
+  ],
+  "pairs_well_with": "Goes with straight-leg jeans, white denim or tailored navy trousers, plus ballet flats or loafers and a trench on top."
+ },
+ "breton_striped_top_02": {
+  "file": "closet/01_tops/breton_striped_top/breton_striped_top_02.jpg",
+  "category": "tops",
+  "item": "breton_striped_top",
+  "occasions": [
+   "casual",
+   "essentials"
+  ],
+  "name": "black and white striped long sleeve crop top",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "pattern": "bold horizontal stripe",
+  "material": "cotton jersey",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "classic",
+   "casual",
+   "parisian",
+   "minimal"
+  ],
+  "pairs_well_with": "Great with high-waisted jeans, a black mini skirt or wide-leg trousers, plus white sneakers or ballet flats."
+ },
+ "cable_knit_sweater_01": {
+  "file": "closet/01_tops/cable_knit_sweater/cable_knit_sweater_01.jpg",
+  "category": "tops",
+  "item": "cable_knit_sweater",
+  "occasions": [
+   "winter",
+   "weekend"
+  ],
+  "name": "cream chunky cable knit turtleneck sweater",
+  "colors": [
+   "cream"
+  ],
+  "pattern": "solid with cable knit texture",
+  "material": "chunky wool knit",
+  "formality": 2,
+  "warmth": 5,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "cozy",
+   "preppy"
+  ],
+  "pairs_well_with": "Goes well with straight-leg jeans or a slim midi skirt, ankle or knee-high boots, and a camel wool coat."
+ },
+ "camel_wool_coat_01": {
+  "file": "closet/06_coats_jackets/camel_wool_coat/camel_wool_coat_01.jpg",
+  "category": "coats_jackets",
+  "item": "camel_wool_coat",
+  "occasions": [
+   "work",
+   "winter"
+  ],
+  "name": "camel coat with faux fur collar",
+  "colors": [
+   "camel",
+   "brown"
+  ],
+  "pattern": "solid",
+  "material": "wool blend with faux fur collar",
+  "formality": 4,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "polished",
+   "feminine",
+   "vintage-inspired"
+  ],
+  "pairs_well_with": "Layer it over a black turtleneck and slim trousers or a knit dress with tights and ankle boots."
+ },
+ "canvas_tote_01": {
+  "file": "closet/11_bags/canvas_tote/canvas_tote_01.jpg",
+  "category": "bags",
+  "item": "canvas_tote",
+  "occasions": [
+   "casual",
+   "groceries"
+  ],
+  "name": "black canvas palm tree tote",
+  "colors": [
+   "black",
+   "grey"
+  ],
+  "pattern": "solid with small palm tree graphic",
+  "material": "cotton canvas",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "casual",
+   "sporty"
+  ],
+  "pairs_well_with": "Goes easily with jeans and a white tee, a linen summer dress and sandals, or leggings and sneakers for errands."
+ },
+ "cardigan_01": {
+  "file": "closet/01_tops/cardigan/cardigan_01.jpg",
+  "category": "tops",
+  "item": "cardigan",
+  "occasions": [
+   "work",
+   "layering"
+  ],
+  "name": "black longline open cardigan",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "lightweight sheer fine knit, likely a cotton or viscose blend",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "relaxed",
+   "slouchy"
+  ],
+  "pairs_well_with": "Layer it over a fitted tank or tee with skinny jeans or leggings and ankle boots, or throw it over a slip dress on cool evenings."
+ },
+ "cardigan_02": {
+  "file": "closet/01_tops/cardigan/cardigan_02.jpg",
+  "category": "tops",
+  "item": "cardigan",
+  "occasions": [
+   "work",
+   "layering"
+  ],
+  "name": "light grey longline open cardigan",
+  "colors": [
+   "light grey"
+  ],
+  "pattern": "solid",
+  "material": "ribbed wool-blend or acrylic knit",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "minimal",
+   "cozy",
+   "relaxed"
+  ],
+  "pairs_well_with": "Layer it over a fitted white tee or black tank with skinny or straight-leg jeans and ankle boots."
+ },
+ "cargo_utility_pants_01": {
+  "file": "closet/02_pants/cargo_utility_pants/cargo_utility_pants_01.jpg",
+  "category": "pants",
+  "item": "cargo_utility_pants",
+  "occasions": [
+   "casual",
+   "streetwear"
+  ],
+  "name": "olive skinny cargo pants",
+  "colors": [
+   "olive green"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton twill",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "utility",
+   "casual",
+   "edgy",
+   "streamlined"
+  ],
+  "pairs_well_with": "Goes well with a white or black fitted tee, a chunky knit or leather jacket, and ankle boots or white sneakers."
+ },
+ "cashmere_sweater_01": {
+  "file": "closet/01_tops/cashmere_sweater/cashmere_sweater_01.jpg",
+  "category": "tops",
+  "item": "cashmere_sweater",
+  "occasions": [
+   "work",
+   "winter",
+   "essentials"
+  ],
+  "name": "cream speckled cashmere sweater",
+  "colors": [
+   "cream",
+   "oatmeal",
+   "brown flecks"
+  ],
+  "pattern": "speckled donegal",
+  "material": "cashmere knit",
+  "formality": 3,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "minimal",
+   "cozy",
+   "classic"
+  ],
+  "pairs_well_with": "Goes easily with straight-leg jeans, tailored camel or chocolate trousers, or a satin midi skirt with ankle boots."
+ },
+ "cashmere_sweater_02": {
+  "file": "closet/01_tops/cashmere_sweater/cashmere_sweater_02.jpg",
+  "category": "tops",
+  "item": "cashmere_sweater",
+  "occasions": [
+   "work",
+   "winter",
+   "essentials"
+  ],
+  "name": "camel cashmere crewneck sweater",
+  "colors": [
+   "warm camel",
+   "rosy tan"
+  ],
+  "pattern": "solid",
+  "material": "cashmere knit",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "cozy"
+  ],
+  "pairs_well_with": "Goes with straight-leg jeans, cream or chocolate trousers, or a satin slip skirt, and layers easily under a wool coat."
+ },
+ "cashmere_sweater_03": {
+  "file": "closet/01_tops/cashmere_sweater/cashmere_sweater_03.jpg",
+  "category": "tops",
+  "item": "cashmere_sweater",
+  "occasions": [
+   "work",
+   "winter",
+   "essentials"
+  ],
+  "name": "black oversized crewneck sweater",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "wool-cashmere blend knit",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "relaxed",
+   "classic"
+  ],
+  "pairs_well_with": "Goes with straight-leg jeans, tailored trousers, or a satin slip skirt, with ankle boots or loafers."
+ },
+ "cashmere_sweater_04": {
+  "file": "closet/01_tops/cashmere_sweater/cashmere_sweater_04.jpg",
+  "category": "tops",
+  "item": "cashmere_sweater",
+  "occasions": [
+   "work",
+   "winter",
+   "essentials"
+  ],
+  "name": "black off-the-shoulder ribbed sweater",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "ribbed cashmere or wool-blend knit",
+  "formality": 3,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "minimal",
+   "elegant",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes well with high-waisted tailored trousers, straight-leg jeans or a sleek midi skirt, plus simple gold earrings to show off the bare neckline."
+ },
+ "chain_strap_bag_01": {
+  "file": "closet/11_bags/chain_strap_bag/chain_strap_bag_01.jpg",
+  "category": "bags",
+  "item": "chain_strap_bag",
+  "occasions": [
+   "date_night"
+  ],
+  "name": "cream quilted chain crossbody bag",
+  "colors": [
+   "cream",
+   "light beige",
+   "gold"
+  ],
+  "pattern": "solid with diamond quilting",
+  "material": "faux leather",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "feminine",
+   "polished",
+   "ladylike"
+  ],
+  "pairs_well_with": "Goes with a tweed jacket and straight-leg jeans, a slip dress, or neutral tailoring with gold jewelry."
+ },
+ "chelsea_boots_01": {
+  "file": "closet/09_shoes/chelsea_boots/chelsea_boots_01.jpg",
+  "category": "shoes",
+  "item": "chelsea_boots",
+  "occasions": [
+   "fall",
+   "winter",
+   "casual"
+  ],
+  "name": "taupe chelsea boots",
+  "colors": [
+   "taupe",
+   "tan"
+  ],
+  "pattern": "solid",
+  "material": "faux nubuck leather with elastic side panels and rubber sole",
+  "formality": 3,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "classic",
+   "minimal",
+   "casual"
+  ],
+  "pairs_well_with": "Goes well with skinny or straight-leg jeans, chunky knits, and a camel or cream coat, or with a midi dress and tights."
+ },
+ "cocktail_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/cocktail_dress/cocktail_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "cocktail_dress",
+  "occasions": [
+   "going_out",
+   "wedding_guest"
+  ],
+  "name": "burgundy velvet off-the-shoulder mini dress",
+  "colors": [
+   "burgundy",
+   "deep wine red"
+  ],
+  "pattern": "solid",
+  "material": "stretch velvet",
+  "formality": 4,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "romantic",
+   "elegant",
+   "glamorous",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes with black strappy heels or sheer tights and pumps, gold jewelry, a small metallic clutch and a tailored black coat."
+ },
+ "combat_boots_01": {
+  "file": "closet/09_shoes/combat_boots/combat_boots_01.jpg",
+  "category": "shoes",
+  "item": "combat_boots",
+  "occasions": [
+   "fall",
+   "casual"
+  ],
+  "name": "black leather lace-up combat boots",
+  "colors": [
+   "black",
+   "yellow",
+   "translucent honey brown"
+  ],
+  "pattern": "solid",
+  "material": "smooth leather with rubber sole",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "edgy",
+   "grunge",
+   "classic",
+   "utilitarian"
+  ],
+  "pairs_well_with": "Great with straight or skinny jeans, tights and a mini skirt, or a floral slip dress topped with a leather jacket or oversized coat."
+ },
+ "corset_bustier_top_01": {
+  "file": "closet/01_tops/corset_bustier_top/corset_bustier_top_01.jpg",
+  "category": "tops",
+  "item": "corset_bustier_top",
+  "occasions": [
+   "going_out",
+   "date_night"
+  ],
+  "name": "black bustier corset top",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "crepe",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "edgy",
+   "feminine"
+  ],
+  "pairs_well_with": "Pairs well with high-waisted tailored trousers, straight-leg jeans or a satin midi skirt, with an oversized blazer layered on top."
+ },
+ "cozy_socks_01": {
+  "file": "closet/08_loungewear/cozy_socks/cozy_socks_01.jpg",
+  "category": "loungewear",
+  "item": "cozy_socks",
+  "occasions": [
+   "lounge",
+   "essentials"
+  ],
+  "name": "sheer white band-aid socks",
+  "colors": [
+   "sheer white",
+   "ivory",
+   "orange"
+  ],
+  "pattern": "band-aid graphic",
+  "material": "sheer nylon blend with opaque knit cuff, heel and toe",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "playful",
+   "quirky",
+   "sheer",
+   "casual"
+  ],
+  "pairs_well_with": "Show them off with loafers, Mary Janes or white sneakers and cropped jeans or a mini skirt."
+ },
+ "cozy_socks_02": {
+  "file": "closet/08_loungewear/cozy_socks/cozy_socks_02.jpg",
+  "category": "loungewear",
+  "item": "cozy_socks",
+  "occasions": [
+   "lounge",
+   "essentials"
+  ],
+  "name": "grey cable knit knee socks",
+  "colors": [
+   "heather grey"
+  ],
+  "pattern": "cable knit texture",
+  "material": "cotton-blend knit",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "cozy",
+   "preppy",
+   "classic"
+  ],
+  "pairs_well_with": "Great with loafers or ankle boots and a mini skirt, or peeking out of tall boots under an oversized sweater."
+ },
+ "crewneck_sweatshirt_01": {
+  "file": "closet/01_tops/crewneck_sweatshirt/crewneck_sweatshirt_01.jpg",
+  "category": "tops",
+  "item": "crewneck_sweatshirt",
+  "occasions": [
+   "casual",
+   "lounge"
+  ],
+  "name": "pale pink side-zip sweatshirt",
+  "colors": [
+   "pale pink",
+   "blush"
+  ],
+  "pattern": "solid",
+  "material": "neoprene-style scuba jersey",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "sporty",
+   "minimal",
+   "modern"
+  ],
+  "pairs_well_with": "Goes well with black leggings, grey joggers or straight-leg jeans and clean white sneakers."
+ },
+ "crop_top_01": {
+  "file": "closet/01_tops/crop_top/crop_top_01.jpg",
+  "category": "tops",
+  "item": "crop_top",
+  "occasions": [
+   "casual",
+   "summer"
+  ],
+  "name": "white square-neck crop tank",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "sporty",
+   "sleek"
+  ],
+  "pairs_well_with": "Goes with high-waisted jeans, cargo pants or a slip skirt, and layers easily under an oversized blazer or open button-down."
+ },
+ "crop_top_02": {
+  "file": "closet/01_tops/crop_top/crop_top_02.jpg",
+  "category": "tops",
+  "item": "crop_top",
+  "occasions": [
+   "casual",
+   "summer"
+  ],
+  "name": "black cross-back knit crop tank",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "fine ribbed knit, likely a viscose or cotton blend",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "sporty",
+   "edgy"
+  ],
+  "pairs_well_with": "Goes well with high-waisted jeans, a slip skirt or wide-leg trousers, with an open shirt or leather jacket layered on top."
+ },
+ "crossbody_bag_01": {
+  "file": "closet/11_bags/crossbody_bag/crossbody_bag_01.jpg",
+  "category": "bags",
+  "item": "crossbody_bag",
+  "occasions": [
+   "casual",
+   "travel"
+  ],
+  "name": "black leather box crossbody bag",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "smooth calfskin leather",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "polished",
+   "structured"
+  ],
+  "pairs_well_with": "Goes with nearly everything, from a tailored wool coat and trousers to a white tee, straight-leg jeans and loafers."
+ },
+ "crossbody_bag_02": {
+  "file": "closet/11_bags/crossbody_bag/crossbody_bag_02.jpg",
+  "category": "bags",
+  "item": "crossbody_bag",
+  "occasions": [
+   "casual",
+   "travel"
+  ],
+  "name": "tan leather chain-lock mini crossbody",
+  "colors": [
+   "tan",
+   "silver",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "smooth leather",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "edgy",
+   "modern",
+   "structured",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes with a white tee, straight-leg jeans and ankle boots, or adds edge to a black slip dress and leather jacket."
+ },
+ "denim_chambray_shirt_01": {
+  "file": "closet/01_tops/denim_chambray_shirt/denim_chambray_shirt_01.jpg",
+  "category": "tops",
+  "item": "denim_chambray_shirt",
+  "occasions": [
+   "casual",
+   "weekend"
+  ],
+  "name": "blue denim western shirt",
+  "colors": [
+   "medium wash denim blue",
+   "cream"
+  ],
+  "pattern": "solid",
+  "material": "cotton denim",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "western",
+   "classic",
+   "casual"
+  ],
+  "pairs_well_with": "Wear it tucked into white or black jeans, with a midi skirt, or open over a simple white tee."
+ },
+ "denim_cutoff_shorts_01": {
+  "file": "closet/05_shorts/denim_cutoff_shorts/denim_cutoff_shorts_01.jpg",
+  "category": "shorts",
+  "item": "denim_cutoff_shorts",
+  "occasions": [
+   "summer",
+   "casual"
+  ],
+  "name": "blue distressed denim cutoff shorts",
+  "colors": [
+   "medium wash denim",
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "cotton denim",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "edgy",
+   "casual",
+   "distressed",
+   "streetwear"
+  ],
+  "pairs_well_with": "Goes well with a fitted tank or oversized white tee, plus ankle boots or sneakers and a light blazer for cooler evenings."
+ },
+ "denim_cutoff_shorts_02": {
+  "file": "closet/05_shorts/denim_cutoff_shorts/denim_cutoff_shorts_02.jpg",
+  "category": "shorts",
+  "item": "denim_cutoff_shorts",
+  "occasions": [
+   "summer",
+   "casual"
+  ],
+  "name": "bleached high-waisted denim cutoffs",
+  "colors": [
+   "very light wash denim",
+   "pale icy blue",
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "rigid cotton denim",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "vintage",
+   "grunge",
+   "casual",
+   "edgy"
+  ],
+  "pairs_well_with": "Goes well with a fitted black tank or tucked-in vintage band tee and sneakers, ankle boots or flat sandals."
+ },
+ "denim_jacket_01": {
+  "file": "closet/06_coats_jackets/denim_jacket/denim_jacket_01.jpg",
+  "category": "coats_jackets",
+  "item": "denim_jacket",
+  "occasions": [
+   "casual",
+   "spring"
+  ],
+  "name": "medium wash denim jacket",
+  "colors": [
+   "medium wash denim",
+   "faded light blue"
+  ],
+  "pattern": "solid",
+  "material": "cotton denim",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "classic",
+   "casual",
+   "americana"
+  ],
+  "pairs_well_with": "Layer it over a floral midi dress, or a white tee with black jeans and sneakers."
+ },
+ "denim_mini_skirt_01": {
+  "file": "closet/03_skirts/denim_mini_skirt/denim_mini_skirt_01.jpg",
+  "category": "skirts",
+  "item": "denim_mini_skirt",
+  "occasions": [
+   "casual",
+   "summer"
+  ],
+  "name": "light wash denim mini skirt",
+  "colors": [
+   "light wash denim",
+   "blue"
+  ],
+  "pattern": "solid",
+  "material": "cotton denim",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "casual",
+   "vintage-inspired",
+   "edgy"
+  ],
+  "pairs_well_with": "Goes with a tucked-in white tee or fitted black tank and sneakers in summer, or a chunky knit, tights and ankle boots in fall."
+ },
+ "evening_clutch_01": {
+  "file": "closet/11_bags/evening_clutch/evening_clutch_01.jpg",
+  "category": "bags",
+  "item": "evening_clutch",
+  "occasions": [
+   "date_night",
+   "wedding_guest"
+  ],
+  "name": "black calf hair flap clutch",
+  "colors": [
+   "black",
+   "silver"
+  ],
+  "pattern": "solid",
+  "material": "calf hair (pony hair) with leather trim",
+  "formality": 4,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "sleek",
+   "minimal",
+   "edgy",
+   "luxe"
+  ],
+  "pairs_well_with": "Goes with a black slip dress and strappy heels, or a sharp blazer with slim trousers and silver jewelry for a night out."
+ },
+ "evening_gown_01": {
+  "file": "closet/04_dresses_jumpsuits/evening_gown/evening_gown_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "evening_gown",
+  "occasions": [
+   "gala",
+   "black_tie"
+  ],
+  "name": "navy bustier maxi gown",
+  "colors": [
+   "navy"
+  ],
+  "pattern": "solid",
+  "material": "viscose jersey or crepe",
+  "formality": 5,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "elegant",
+   "romantic",
+   "minimal",
+   "classic"
+  ],
+  "pairs_well_with": "Goes with strappy metallic heels, a small satin clutch and delicate drop earrings, plus a tailored wrap or cropped jacket on cooler evenings."
+ },
+ "eyeglasses_01": {
+  "file": "closet/12_accessories/eyeglasses/eyeglasses_01.jpg",
+  "category": "accessories",
+  "item": "eyeglasses",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "black square eyeglasses",
+  "colors": [
+   "black",
+   "clear",
+   "silver"
+  ],
+  "pattern": "solid",
+  "material": "acetate",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "minimal",
+   "bookish"
+  ],
+  "pairs_well_with": "Goes with nearly everything, from a white tee and jeans to a tailored blazer and trousers."
+ },
+ "faux_fur_teddy_coat_01": {
+  "file": "closet/06_coats_jackets/faux_fur_teddy_coat/faux_fur_teddy_coat_01.jpg",
+  "category": "coats_jackets",
+  "item": "faux_fur_teddy_coat",
+  "occasions": [
+   "winter",
+   "going_out"
+  ],
+  "name": "light brown faux fur coat",
+  "colors": [
+   "light brown",
+   "caramel",
+   "honey blonde"
+  ],
+  "pattern": "solid",
+  "material": "faux fur with satin-like lining",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "vintage",
+   "glamorous",
+   "retro",
+   "cozy"
+  ],
+  "pairs_well_with": "Goes well with a black turtleneck, straight-leg jeans and ankle boots, or thrown over a slip dress for a night out."
+ },
+ "flannel_plaid_shirt_01": {
+  "file": "closet/01_tops/flannel_plaid_shirt/flannel_plaid_shirt_01.jpg",
+  "category": "tops",
+  "item": "flannel_plaid_shirt",
+  "occasions": [
+   "casual",
+   "fall"
+  ],
+  "name": "red plaid flannel shirt with frayed hem",
+  "colors": [
+   "red",
+   "navy",
+   "white"
+  ],
+  "pattern": "plaid",
+  "material": "cotton flannel",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "grunge",
+   "edgy",
+   "casual",
+   "distressed"
+  ],
+  "pairs_well_with": "Wear it open over a white or black tee with skinny or straight-leg jeans and ankle or combat boots, or layer it under a leather jacket."
+ },
+ "flared_bootcut_jeans_01": {
+  "file": "closet/02_pants/flared_bootcut_jeans/flared_bootcut_jeans_01.jpg",
+  "category": "pants",
+  "item": "flared_bootcut_jeans",
+  "occasions": [
+   "casual",
+   "date_night"
+  ],
+  "name": "mid-wash flared jeans",
+  "colors": [
+   "medium blue denim"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "70s-inspired",
+   "casual",
+   "sleek"
+  ],
+  "pairs_well_with": "Goes well with a fitted tee or tucked-in blouse, heeled ankle boots and a cropped leather or suede jacket."
+ },
+ "flat_sandals_01": {
+  "file": "closet/09_shoes/flat_sandals/flat_sandals_01.jpg",
+  "category": "shoes",
+  "item": "flat_sandals",
+  "occasions": [
+   "summer"
+  ],
+  "name": "black snake-embossed T-strap sandals",
+  "colors": [
+   "black",
+   "tan"
+  ],
+  "pattern": "snakeskin embossed",
+  "material": "leather",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "bohemian",
+   "edgy"
+  ],
+  "pairs_well_with": "Goes with breezy sundresses, slip skirts, denim shorts, or cropped linen trousers for easy warm-weather outfits."
+ },
+ "floral_sundress_01": {
+  "file": "closet/04_dresses_jumpsuits/floral_sundress/floral_sundress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "floral_sundress",
+  "occasions": [
+   "summer",
+   "brunch"
+  ],
+  "name": "yellow floral jacquard midi dress",
+  "colors": [
+   "yellow",
+   "ivory",
+   "taupe"
+  ],
+  "pattern": "large-scale floral",
+  "material": "cotton-silk blend jacquard",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "feminine",
+   "retro",
+   "romantic",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with nude or metallic strappy heels, a small clutch, and delicate gold jewelry for weddings and garden parties."
+ },
+ "floral_sundress_02": {
+  "file": "closet/04_dresses_jumpsuits/floral_sundress/floral_sundress_02.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "floral_sundress",
+  "occasions": [
+   "summer",
+   "brunch"
+  ],
+  "name": "navy floral skater dress",
+  "colors": [
+   "navy",
+   "pink",
+   "teal green",
+   "white"
+  ],
+  "pattern": "floral",
+  "material": "polyester scuba satin",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "romantic",
+   "feminine",
+   "flirty"
+  ],
+  "pairs_well_with": "Goes well with strappy heels and a small clutch for a night out, or a cropped leather jacket when it cools down."
+ },
+ "gloves_01": {
+  "file": "closet/12_accessories/gloves/gloves_01.jpg",
+  "category": "accessories",
+  "item": "gloves",
+  "occasions": [
+   "winter"
+  ],
+  "name": "black leather gloves",
+  "colors": [
+   "black",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "smooth leather",
+  "formality": 4,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "polished",
+   "minimal"
+  ],
+  "pairs_well_with": "Pairs beautifully with a tailored wool coat, a cashmere scarf, and a black leather bag with gold hardware."
+ },
+ "gloves_02": {
+  "file": "closet/12_accessories/gloves/gloves_02.jpg",
+  "category": "accessories",
+  "item": "gloves",
+  "occasions": [
+   "winter"
+  ],
+  "name": "grey cashmere knit gloves",
+  "colors": [
+   "heather grey"
+  ],
+  "pattern": "solid",
+  "material": "cashmere knit",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "polished"
+  ],
+  "pairs_well_with": "Pairs easily with a tailored wool coat in camel, black or navy and a soft knit scarf for cold city days."
+ },
+ "graphic_tee_01": {
+  "file": "closet/01_tops/graphic_tee/graphic_tee_01.jpg",
+  "category": "tops",
+  "item": "graphic_tee",
+  "occasions": [
+   "casual",
+   "weekend"
+  ],
+  "name": "white Calvin Klein logo tee",
+  "colors": [
+   "white",
+   "black",
+   "grey"
+  ],
+  "pattern": "logo graphic",
+  "material": "cotton jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "casual",
+   "90s",
+   "sporty",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes with straight-leg jeans or denim cutoffs and white sneakers, or layered under a black leather jacket."
+ },
+ "graphic_tee_02": {
+  "file": "closet/01_tops/graphic_tee/graphic_tee_02.jpg",
+  "category": "tops",
+  "item": "graphic_tee",
+  "occasions": [
+   "casual",
+   "weekend"
+  ],
+  "name": "cream Rolling Stones graphic tee",
+  "colors": [
+   "cream",
+   "red",
+   "blue",
+   "white",
+   "dark brown"
+  ],
+  "pattern": "graphic band print with American flag tongue-and-lips logo",
+  "material": "distressed cotton jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "vintage",
+   "edgy",
+   "rock",
+   "casual"
+  ],
+  "pairs_well_with": "Goes with light wash or black jeans, denim cutoffs, or a leather mini skirt, plus a black leather jacket and ankle boots."
+ },
+ "hair_clips_scrunchies_01": {
+  "file": "closet/10_hats/hair_clips_scrunchies/hair_clips_scrunchies_01.jpg",
+  "category": "hats",
+  "item": "hair_clips_scrunchies",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "shiny pale pink scrunchie",
+  "colors": [
+   "pale pink",
+   "silver"
+  ],
+  "pattern": "solid",
+  "material": "metallic-coated nylon spandex",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "playful",
+   "sporty",
+   "retro",
+   "girly"
+  ],
+  "pairs_well_with": "Goes with a white baby tee and light wash jeans, or a slicked-back ponytail with a matching workout set."
+ },
+ "hair_clips_scrunchies_02": {
+  "file": "closet/10_hats/hair_clips_scrunchies/hair_clips_scrunchies_02.jpg",
+  "category": "hats",
+  "item": "hair_clips_scrunchies",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "black snap hair clips",
+  "colors": [
+   "black",
+   "silver"
+  ],
+  "pattern": "solid",
+  "material": "enamel-coated metal",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "90s",
+   "casual",
+   "playful"
+  ],
+  "pairs_well_with": "Goes with almost anything, especially a baby tee and jeans or a slip dress for a 90s-inspired look."
+ },
+ "high_waisted_tailored_shorts_01": {
+  "file": "closet/05_shorts/high_waisted_tailored_shorts/high_waisted_tailored_shorts_01.jpg",
+  "category": "shorts",
+  "item": "high_waisted_tailored_shorts",
+  "occasions": [
+   "summer",
+   "work"
+  ],
+  "name": "beige belted paperbag shorts",
+  "colors": [
+   "beige",
+   "khaki tan"
+  ],
+  "pattern": "solid",
+  "material": "cotton-linen blend",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "utilitarian",
+   "safari",
+   "relaxed",
+   "feminine"
+  ],
+  "pairs_well_with": "Tuck in a fitted white tank or a lightweight linen shirt and add tan leather sandals to balance the voluminous high-waisted shape."
+ },
+ "hoodie_01": {
+  "file": "closet/01_tops/hoodie/hoodie_01.jpg",
+  "category": "tops",
+  "item": "hoodie",
+  "occasions": [
+   "casual",
+   "lounge"
+  ],
+  "name": "charcoal longline fleece hoodie",
+  "colors": [
+   "charcoal grey",
+   "black"
+  ],
+  "pattern": "heathered solid",
+  "material": "sweater-knit polyester fleece",
+  "formality": 2,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "sporty",
+   "outdoorsy",
+   "casual",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes well over a fitted tee or thin turtleneck with black leggings or slim jeans and ankle boots or sneakers."
+ },
+ "hoodie_02": {
+  "file": "closet/01_tops/hoodie/hoodie_02.jpg",
+  "category": "tops",
+  "item": "hoodie",
+  "occasions": [
+   "casual",
+   "lounge"
+  ],
+  "name": "army green oversized hoodie",
+  "colors": [
+   "army green"
+  ],
+  "pattern": "solid",
+  "material": "cotton-blend fleece",
+  "formality": 1,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "casual",
+   "sporty",
+   "relaxed",
+   "streetwear"
+  ],
+  "pairs_well_with": "Goes well with black leggings, straight-leg jeans or bike shorts with white sneakers, and layers easily under a denim jacket or wool coat."
+ },
+ "hoop_earrings_01": {
+  "file": "closet/12_accessories/hoop_earrings/hoop_earrings_01.jpg",
+  "category": "accessories",
+  "item": "hoop_earrings",
+  "occasions": [
+   "everyday",
+   "date_night"
+  ],
+  "name": "large thin silver hoop earrings",
+  "colors": [
+   "silver"
+  ],
+  "pattern": "solid",
+  "material": "polished silver-tone metal",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "modern"
+  ],
+  "pairs_well_with": "Goes with everything from a white tee and jeans to a slip dress or little black dress, especially with hair pulled back."
+ },
+ "hoop_earrings_02": {
+  "file": "closet/12_accessories/hoop_earrings/hoop_earrings_02.jpg",
+  "category": "accessories",
+  "item": "hoop_earrings",
+  "occasions": [
+   "everyday",
+   "date_night"
+  ],
+  "name": "large gold hoop earrings",
+  "colors": [
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "polished gold-plated metal",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "minimal",
+   "bold",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with everything from a white tee and jeans to a slip dress or sleek blazer, especially with hair pulled back."
+ },
+ "joggers_sweatpants_01": {
+  "file": "closet/02_pants/joggers_sweatpants/joggers_sweatpants_01.jpg",
+  "category": "pants",
+  "item": "joggers_sweatpants",
+  "occasions": [
+   "lounge",
+   "casual"
+  ],
+  "name": "black Nike logo joggers",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "pattern": "solid with white logo and contrast 'Just Do It' waistband",
+  "material": "cotton-blend fleece",
+  "formality": 1,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "sporty",
+   "casual",
+   "streetwear"
+  ],
+  "pairs_well_with": "Goes well with a white cropped tee or fitted tank, a bomber or denim jacket, and clean white sneakers."
+ },
+ "joggers_sweatpants_02": {
+  "file": "closet/02_pants/joggers_sweatpants/joggers_sweatpants_02.jpg",
+  "category": "pants",
+  "item": "joggers_sweatpants",
+  "occasions": [
+   "lounge",
+   "casual"
+  ],
+  "name": "light grey cashmere joggers",
+  "colors": [
+   "light heather grey"
+  ],
+  "pattern": "solid",
+  "material": "cashmere knit",
+  "formality": 2,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "minimal",
+   "cozy",
+   "relaxed",
+   "elevated loungewear"
+  ],
+  "pairs_well_with": "Goes with a fitted white tee or matching grey knit, clean white sneakers and a long camel or black wool coat."
+ },
+ "jumpsuit_01": {
+  "file": "closet/04_dresses_jumpsuits/jumpsuit/jumpsuit_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "jumpsuit",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "black skinny denim overalls",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "casual",
+   "edgy",
+   "minimal",
+   "utilitarian"
+  ],
+  "pairs_well_with": "Layer over a fitted white tee, striped long sleeve or slim turtleneck with ankle boots or sneakers and a leather jacket."
+ },
+ "knee_high_boots_01": {
+  "file": "closet/09_shoes/knee_high_boots/knee_high_boots_01.jpg",
+  "category": "shoes",
+  "item": "knee_high_boots",
+  "occasions": [
+   "fall",
+   "winter",
+   "date_night"
+  ],
+  "name": "black leather over-the-knee flat boots",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "smooth leather with stretch fabric back panel",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "sleek",
+   "classic",
+   "minimal",
+   "polished"
+  ],
+  "pairs_well_with": "Goes well with skinny jeans or leggings and an oversized sweater, or a short knit dress with tights and a wool coat."
+ },
+ "lace_trim_cami_01": {
+  "file": "closet/01_tops/lace_trim_cami/lace_trim_cami_01.jpg",
+  "category": "tops",
+  "item": "lace_trim_cami",
+  "occasions": [
+   "date_night"
+  ],
+  "name": "black crochet lace cami",
+  "colors": [
+   "black"
+  ],
+  "pattern": "floral lace",
+  "material": "guipure crochet lace, likely cotton-polyester blend, partially lined",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "romantic",
+   "feminine",
+   "edgy",
+   "going-out"
+  ],
+  "pairs_well_with": "Goes with high-waisted jeans or a satin midi skirt, or layered under a black blazer or leather jacket for a night out."
+ },
+ "laptop_work_bag_01": {
+  "file": "closet/11_bags/laptop_work_bag/laptop_work_bag_01.jpg",
+  "category": "bags",
+  "item": "laptop_work_bag",
+  "occasions": [
+   "work"
+  ],
+  "name": "black structured leather work tote",
+  "colors": [
+   "black",
+   "silver"
+  ],
+  "pattern": "solid",
+  "material": "saffiano-style textured leather",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "polished",
+   "structured",
+   "classic"
+  ],
+  "pairs_well_with": "Goes with tailored trousers, blazers, and loafers for the office, or a wool coat and dark denim for a smart commute look."
+ },
+ "layering_necklace_01": {
+  "file": "closet/12_accessories/layering_necklace/layering_necklace_01.jpg",
+  "category": "accessories",
+  "item": "layering_necklace",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "gold mother-of-pearl pendant necklace",
+  "colors": [
+   "gold",
+   "pearl white",
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "gold-tone metal with mother-of-pearl inlay",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "bohemian",
+   "vintage-inspired"
+  ],
+  "pairs_well_with": "Layer it with shorter fine gold chains over a simple tank, open-collar silk blouse, or fine-knit sweater."
+ },
+ "layering_necklace_02": {
+  "file": "closet/12_accessories/layering_necklace/layering_necklace_02.jpg",
+  "category": "accessories",
+  "item": "layering_necklace",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "gold crescent moon pendant necklace",
+  "colors": [
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "gold-tone metal, possibly solid gold or gold-plated",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "delicate",
+   "celestial",
+   "feminine"
+  ],
+  "pairs_well_with": "Layer it with other fine gold chains over a simple tank, open-collar shirt, or V-neck knit or slip dress."
+ },
+ "leather_mini_skirt_01": {
+  "file": "closet/03_skirts/leather_mini_skirt/leather_mini_skirt_01.jpg",
+  "category": "skirts",
+  "item": "leather_mini_skirt",
+  "occasions": [
+   "going_out",
+   "date_night"
+  ],
+  "name": "black faux leather A-line skirt",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "faux leather",
+  "formality": 3,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "edgy",
+   "classic",
+   "feminine",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes with a tucked-in fitted knit or fine turtleneck and ankle boots, since the flared knee-length shape balances a slim top."
+ },
+ "leather_moto_jacket_01": {
+  "file": "closet/06_coats_jackets/leather_moto_jacket/leather_moto_jacket_01.jpg",
+  "category": "coats_jackets",
+  "item": "leather_moto_jacket",
+  "occasions": [
+   "casual",
+   "date_night"
+  ],
+  "name": "black cropped moto jacket",
+  "colors": [
+   "black",
+   "antique brass"
+  ],
+  "pattern": "solid",
+  "material": "faux leather",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall"
+  ],
+  "style": [
+   "edgy",
+   "moto",
+   "classic",
+   "fitted"
+  ],
+  "pairs_well_with": "Layer it over a white tee and high-waisted jeans with ankle boots, or toughen up a floral slip dress."
+ },
+ "leather_pants_01": {
+  "file": "closet/02_pants/leather_pants/leather_pants_01.jpg",
+  "category": "pants",
+  "item": "leather_pants",
+  "occasions": [
+   "date_night",
+   "going_out"
+  ],
+  "name": "black leather skinny pants",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "leather",
+  "formality": 3,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "edgy",
+   "sleek",
+   "minimal",
+   "rocker"
+  ],
+  "pairs_well_with": "Goes well with an oversized knit or a simple tee and blazer, finished with ankle boots."
+ },
+ "leather_tote_01": {
+  "file": "closet/11_bags/leather_tote/leather_tote_01.jpg",
+  "category": "bags",
+  "item": "leather_tote",
+  "occasions": [
+   "work",
+   "essentials"
+  ],
+  "name": "cognac brown leather tote",
+  "colors": [
+   "cognac brown"
+  ],
+  "pattern": "solid",
+  "material": "smooth leather",
+  "formality": 4,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with tailored trousers and a crisp shirt for work, or straight-leg jeans, a knit and a camel or navy coat on weekends."
+ },
+ "leggings_01": {
+  "file": "closet/07_activewear/leggings/leggings_01.jpg",
+  "category": "activewear",
+  "item": "leggings",
+  "occasions": [
+   "gym",
+   "yoga",
+   "lounge"
+  ],
+  "name": "black high-waisted leggings",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "cotton-elastane stretch jersey",
+  "formality": 1,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "sporty",
+   "casual"
+  ],
+  "pairs_well_with": "Goes with an oversized sweatshirt and sneakers, or a long knit sweater and ankle boots."
+ },
+ "leggings_02": {
+  "file": "closet/07_activewear/leggings/leggings_02.jpg",
+  "category": "activewear",
+  "item": "leggings",
+  "occasions": [
+   "gym",
+   "yoga",
+   "lounge"
+  ],
+  "name": "grey marled leggings",
+  "colors": [
+   "heather grey",
+   "black"
+  ],
+  "pattern": "marled space-dye",
+  "material": "polyester-elastane stretch jersey",
+  "formality": 1,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "sporty",
+   "casual",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes with a black sports bra or fitted tank, an oversized sweatshirt or zip hoodie, and black or white sneakers."
+ },
+ "leggings_03": {
+  "file": "closet/07_activewear/leggings/leggings_03.jpg",
+  "category": "activewear",
+  "item": "leggings",
+  "occasions": [
+   "gym",
+   "yoga",
+   "lounge"
+  ],
+  "name": "black high-waist skinny pants",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton blend",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "edgy"
+  ],
+  "pairs_well_with": "Goes well with cropped knits, oversized sweaters or a leather jacket with ankle boots."
+ },
+ "linen_cotton_shorts_01": {
+  "file": "closet/05_shorts/linen_cotton_shorts/linen_cotton_shorts_01.jpg",
+  "category": "shorts",
+  "item": "linen_cotton_shorts",
+  "occasions": [
+   "summer",
+   "vacation"
+  ],
+  "name": "navy tailored shorts",
+  "colors": [
+   "navy"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton blend",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "preppy",
+   "minimal",
+   "classic",
+   "tailored"
+  ],
+  "pairs_well_with": "Goes well with a tucked-in white button-down or breton stripe tee and tan sandals or loafers."
+ },
+ "linen_shirt_01": {
+  "file": "closet/01_tops/linen_shirt/linen_shirt_01.jpg",
+  "category": "tops",
+  "item": "linen_shirt",
+  "occasions": [
+   "summer",
+   "vacation"
+  ],
+  "name": "white linen button-up shirt",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "linen",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "relaxed"
+  ],
+  "pairs_well_with": "Goes easily with light wash jeans, tailored shorts, or wide-leg trousers, and layers well open over a fitted tank."
+ },
+ "linen_shirt_02": {
+  "file": "closet/01_tops/linen_shirt/linen_shirt_02.jpg",
+  "category": "tops",
+  "item": "linen_shirt",
+  "occasions": [
+   "summer",
+   "vacation"
+  ],
+  "name": "blue-grey chambray boxy top",
+  "colors": [
+   "blue-grey",
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "linen-cotton blend",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "relaxed",
+   "modern"
+  ],
+  "pairs_well_with": "Goes well with white jeans, tailored navy trousers or a high-waisted midi skirt and simple leather sandals."
+ },
+ "little_black_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/little_black_dress/little_black_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "little_black_dress",
+  "occasions": [
+   "date_night",
+   "essentials"
+  ],
+  "name": "black sleeveless fit-and-flare mini dress",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "structured polyester blend, scuba or crepe-like",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "feminine",
+   "minimal",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with strappy heels and delicate jewelry for cocktails, or sheer black tights, ankle boots and a cropped jacket in cooler weather."
+ },
+ "little_black_dress_02": {
+  "file": "closet/04_dresses_jumpsuits/little_black_dress/little_black_dress_02.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "little_black_dress",
+  "occasions": [
+   "date_night",
+   "essentials"
+  ],
+  "name": "black sleeveless shift mini dress",
+  "colors": [
+   "black",
+   "white",
+   "grey"
+  ],
+  "pattern": "solid with contrast woven trim on patch pocket",
+  "material": "wool-blend crepe",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "mod",
+   "edgy",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with black ankle boots or pointed slingbacks and a cropped leather jacket, or sheer tights and a tailored coat when it's cooler."
+ },
+ "loafers_01": {
+  "file": "closet/09_shoes/loafers/loafers_01.jpg",
+  "category": "shoes",
+  "item": "loafers",
+  "occasions": [
+   "work"
+  ],
+  "name": "black patent buckle loafers",
+  "colors": [
+   "black",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "patent leather",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "polished",
+   "classic",
+   "preppy",
+   "menswear-inspired"
+  ],
+  "pairs_well_with": "Goes well with cropped tailored trousers, straight-leg jeans, or a mini skirt with sheer tights and a blazer."
+ },
+ "long_wool_coat_01": {
+  "file": "closet/06_coats_jackets/long_wool_coat/long_wool_coat_01.jpg",
+  "category": "coats_jackets",
+  "item": "long_wool_coat",
+  "occasions": [
+   "work",
+   "winter"
+  ],
+  "name": "grey tweed single-button coat",
+  "colors": [
+   "grey",
+   "white",
+   "black"
+  ],
+  "pattern": "marled tweed",
+  "material": "wool-blend boucl\u00e9 tweed",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "polished"
+  ],
+  "pairs_well_with": "Layer it over a black turtleneck with slim jeans or tailored trousers and ankle boots."
+ },
+ "luggage_suitcase_01": {
+  "file": "closet/11_bags/luggage_suitcase/luggage_suitcase_01.jpg",
+  "category": "bags",
+  "item": "luggage_suitcase",
+  "occasions": [
+   "travel"
+  ],
+  "name": "white hardside carry-on spinner",
+  "colors": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "pattern": "solid",
+  "material": "hard-shell ABS plastic",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "modern",
+   "sporty"
+  ],
+  "pairs_well_with": "Goes with easy travel outfits like black leggings or straight jeans, a trench or oversized blazer, white sneakers and a black tote."
+ },
+ "maxi_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/maxi_dress/maxi_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "maxi_dress",
+  "occasions": [
+   "summer",
+   "vacation",
+   "wedding_guest"
+  ],
+  "name": "cream embellished chiffon maxi dress",
+  "colors": [
+   "cream",
+   "ivory",
+   "rose gold"
+  ],
+  "pattern": "solid",
+  "material": "chiffon",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "romantic",
+   "grecian",
+   "elegant",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes with metallic strappy heels, delicate gold or rose gold jewelry, and a small clutch for summer parties or formal events."
+ },
+ "maxi_skirt_01": {
+  "file": "closet/03_skirts/maxi_skirt/maxi_skirt_01.jpg",
+  "category": "skirts",
+  "item": "maxi_skirt",
+  "occasions": [
+   "summer",
+   "vacation"
+  ],
+  "name": "blush pleated maxi skirt",
+  "colors": [
+   "blush pink",
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "silk chiffon",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "romantic",
+   "feminine",
+   "elegant",
+   "bohemian"
+  ],
+  "pairs_well_with": "Goes well with a fitted black bodysuit or tucked-in silk camisole and strappy heels, or a cropped leather jacket for an edgier look."
+ },
+ "mini_bag_01": {
+  "file": "closet/11_bags/mini_bag/mini_bag_01.jpg",
+  "category": "bags",
+  "item": "mini_bag",
+  "occasions": [
+   "going_out"
+  ],
+  "name": "blush pink saddle crossbody bag",
+  "colors": [
+   "blush pink",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "pebbled leather",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "feminine",
+   "polished",
+   "romantic",
+   "boho-chic"
+  ],
+  "pairs_well_with": "Goes with flowy midi dresses, cream knits, light wash denim and camel or white tailoring, especially with gold jewelry."
+ },
+ "mules_01": {
+  "file": "closet/09_shoes/mules/mules_01.jpg",
+  "category": "shoes",
+  "item": "mules",
+  "occasions": [
+   "work",
+   "brunch"
+  ],
+  "name": "black suede block-heel mules",
+  "colors": [
+   "black",
+   "tan"
+  ],
+  "pattern": "solid",
+  "material": "suede",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "chic"
+  ],
+  "pairs_well_with": "Goes with cropped straight-leg jeans, a slip skirt, or a simple midi dress for an easy day-to-night look."
+ },
+ "nude_pumps_01": {
+  "file": "closet/09_shoes/nude_pumps/nude_pumps_01.jpg",
+  "category": "shoes",
+  "item": "nude_pumps",
+  "occasions": [
+   "work",
+   "wedding_guest"
+  ],
+  "name": "nude patent pointed-toe pumps",
+  "colors": [
+   "nude beige",
+   "dusty pink",
+   "red"
+  ],
+  "pattern": "solid",
+  "material": "patent leather",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "classic",
+   "polished",
+   "feminine",
+   "sexy"
+  ],
+  "pairs_well_with": "Goes with almost anything dressy, from a slip dress or pencil skirt to tailored trousers or slim jeans with a blazer."
+ },
+ "one_piece_swimsuit_01": {
+  "file": "closet/07_activewear/one_piece_swimsuit/one_piece_swimsuit_01.jpg",
+  "category": "activewear",
+  "item": "one_piece_swimsuit",
+  "occasions": [
+   "beach",
+   "summer"
+  ],
+  "name": "black plunge cutout one-piece swimsuit",
+  "colors": [
+   "black",
+   "silver"
+  ],
+  "pattern": "solid",
+  "material": "stretch nylon-elastane swim fabric",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "summer"
+  ],
+  "style": [
+   "sexy",
+   "edgy",
+   "minimal",
+   "sleek"
+  ],
+  "pairs_well_with": "Goes with a sheer black sarong or an open white linen shirt, flat sandals and oversized sunglasses, or high-waisted denim shorts as a bodysuit."
+ },
+ "oversized_chunky_sweater_01": {
+  "file": "closet/01_tops/oversized_chunky_sweater/oversized_chunky_sweater_01.jpg",
+  "category": "tops",
+  "item": "oversized_chunky_sweater",
+  "occasions": [
+   "winter",
+   "lounge"
+  ],
+  "name": "grey oversized turtleneck sweater",
+  "colors": [
+   "heather grey"
+  ],
+  "pattern": "solid",
+  "material": "wool or cashmere-blend knit",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "cozy",
+   "slouchy",
+   "classic"
+  ],
+  "pairs_well_with": "Balances well with slim or straight-leg jeans, leather leggings, or a satin midi skirt with ankle boots."
+ },
+ "pajama_set_01": {
+  "file": "closet/08_loungewear/pajama_set/pajama_set_01.jpg",
+  "category": "loungewear",
+  "item": "pajama_set",
+  "occasions": [
+   "sleep",
+   "lounge"
+  ],
+  "name": "blush pink satin pajama shirt",
+  "colors": [
+   "blush pink",
+   "dusty rose"
+  ],
+  "pattern": "solid",
+  "material": "silk-blend satin with lace shoulder panels",
+  "formality": 1,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "romantic",
+   "feminine",
+   "elegant",
+   "lingerie-inspired"
+  ],
+  "pairs_well_with": "Wear with matching satin pajama pants or shorts for lounging, or tuck into high-waisted jeans with a delicate necklace for a night out."
+ },
+ "pajama_set_02": {
+  "file": "closet/08_loungewear/pajama_set/pajama_set_02.jpg",
+  "category": "loungewear",
+  "item": "pajama_set",
+  "occasions": [
+   "sleep",
+   "lounge"
+  ],
+  "name": "red buffalo check silk pants with lace hem",
+  "colors": [
+   "red",
+   "black"
+  ],
+  "pattern": "buffalo check",
+  "material": "silk with lace trim",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "romantic",
+   "edgy",
+   "slinky",
+   "grunge"
+  ],
+  "pairs_well_with": "Wear with a black silk camisole for lounging, or a fitted black knit and pointed heels for a pajama-dressing look out."
+ },
+ "pearl_jewelry_01": {
+  "file": "closet/12_accessories/pearl_jewelry/pearl_jewelry_01.jpg",
+  "category": "accessories",
+  "item": "pearl_jewelry",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "cream pearl stud earrings",
+  "colors": [
+   "cream",
+   "ivory",
+   "champagne"
+  ],
+  "pattern": "solid",
+  "material": "faux or glass pearl with metal posts (posts not visible)",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "minimal",
+   "polished",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes with nearly everything, from a crisp white shirt and blazer to a little black dress or a simple knit and jeans."
+ },
+ "pencil_skirt_01": {
+  "file": "closet/03_skirts/pencil_skirt/pencil_skirt_01.jpg",
+  "category": "skirts",
+  "item": "pencil_skirt",
+  "occasions": [
+   "work"
+  ],
+  "name": "black crepe midi pencil skirt",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "crepe",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "elegant",
+   "polished"
+  ],
+  "pairs_well_with": "Pairs well with a tucked-in silk blouse or fitted knit and strappy heels, with the front slit showing off the shoes."
+ },
+ "pleated_midi_skirt_01": {
+  "file": "closet/03_skirts/pleated_midi_skirt/pleated_midi_skirt_01.jpg",
+  "category": "skirts",
+  "item": "pleated_midi_skirt",
+  "occasions": [
+   "work",
+   "brunch"
+  ],
+  "name": "rose gold pleated midi skirt",
+  "colors": [
+   "rose gold",
+   "champagne",
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "metallic polyester satin",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "glamorous",
+   "feminine",
+   "modern"
+  ],
+  "pairs_well_with": "Pairs well with a tucked-in black fine-knit sweater and ankle boots, or a simple white tee and sneakers to dress it down."
+ },
+ "puffer_jacket_01": {
+  "file": "closet/06_coats_jackets/puffer_jacket/puffer_jacket_01.jpg",
+  "category": "coats_jackets",
+  "item": "puffer_jacket",
+  "occasions": [
+   "winter",
+   "snow"
+  ],
+  "name": "black puffer jacket with shearling collar",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "quilted nylon with down-style fill and shearling or faux-shearling collar",
+  "formality": 2,
+  "warmth": 5,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "streetwear",
+   "cozy",
+   "urban"
+  ],
+  "pairs_well_with": "Goes with straight-leg jeans, a chunky knit and ankle boots or sneakers for cold city days."
+ },
+ "rain_boots_01": {
+  "file": "closet/09_shoes/rain_boots/rain_boots_01.jpg",
+  "category": "shoes",
+  "item": "rain_boots",
+  "occasions": [
+   "rain"
+  ],
+  "name": "black tall rain boots",
+  "colors": [
+   "black",
+   "white",
+   "red"
+  ],
+  "pattern": "solid",
+  "material": "matte rubber",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "practical",
+   "minimal",
+   "outdoorsy"
+  ],
+  "pairs_well_with": "Goes with skinny jeans or leggings, a chunky knit and a trench or rain jacket on wet city days."
+ },
+ "raincoat_01": {
+  "file": "closet/06_coats_jackets/raincoat/raincoat_01.jpg",
+  "category": "coats_jackets",
+  "item": "raincoat",
+  "occasions": [
+   "rain"
+  ],
+  "name": "black hooded rain jacket",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "waterproof nylon shell",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "sporty",
+   "outdoorsy",
+   "functional",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes well with leggings or straight-leg jeans, a simple tee or light fleece, and sneakers or rain boots on wet days."
+ },
+ "ribbed_tank_top_01": {
+  "file": "closet/01_tops/ribbed_tank_top/ribbed_tank_top_01.jpg",
+  "category": "tops",
+  "item": "ribbed_tank_top",
+  "occasions": [
+   "essentials",
+   "summer"
+  ],
+  "name": "heather grey racerback tank",
+  "colors": [
+   "heather grey"
+  ],
+  "pattern": "solid",
+  "material": "lightweight wool-blend jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "sporty",
+   "relaxed"
+  ],
+  "pairs_well_with": "Goes well with black skinny or straight-leg jeans, denim cutoffs, or layered under a leather jacket or slouchy cardigan."
+ },
+ "ribbed_tank_top_02": {
+  "file": "closet/01_tops/ribbed_tank_top/ribbed_tank_top_02.jpg",
+  "category": "tops",
+  "item": "ribbed_tank_top",
+  "occasions": [
+   "essentials",
+   "summer"
+  ],
+  "name": "ivory silk bubble-hem tank",
+  "colors": [
+   "ivory",
+   "off-white"
+  ],
+  "pattern": "solid",
+  "material": "silk",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "feminine",
+   "modern",
+   "polished"
+  ],
+  "pairs_well_with": "Goes well with high-waisted tailored trousers, straight-leg jeans or a slim midi skirt that lets the gathered bubble hem sit just at the waist."
+ },
+ "ribbed_tank_top_03": {
+  "file": "closet/01_tops/ribbed_tank_top/ribbed_tank_top_03.jpg",
+  "category": "tops",
+  "item": "ribbed_tank_top",
+  "occasions": [
+   "essentials",
+   "summer"
+  ],
+  "name": "olive grey racerback tank",
+  "colors": [
+   "olive grey",
+   "taupe"
+  ],
+  "pattern": "solid",
+  "material": "lightweight cotton jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "edgy",
+   "off-duty"
+  ],
+  "pairs_well_with": "Layer this long, curved-hem tank under a black leather jacket with skinny or slouchy black jeans and chunky boots."
+ },
+ "ribbed_tank_top_04": {
+  "file": "closet/01_tops/ribbed_tank_top/ribbed_tank_top_04.jpg",
+  "category": "tops",
+  "item": "ribbed_tank_top",
+  "occasions": [
+   "essentials",
+   "summer"
+  ],
+  "name": "black cutout strappy cami",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "lightweight crepe or viscose blend",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "90s-inspired"
+  ],
+  "pairs_well_with": "Goes with high-waisted jeans, a satin slip skirt, or tailored trousers, with an oversized blazer layered on top for evenings out."
+ },
+ "rings_01": {
+  "file": "closet/12_accessories/rings/rings_01.jpg",
+  "category": "accessories",
+  "item": "rings",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "gold stacking ring set with black stone",
+  "colors": [
+   "gold",
+   "black",
+   "smoky grey"
+  ],
+  "pattern": "solid",
+  "material": "polished gold-tone metal with black baguette and smoky round crystal stones",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "modern",
+   "edgy"
+  ],
+  "pairs_well_with": "Stack them with a black slip dress, a crisp white shirt, or a leather jacket and jeans, alongside other simple gold jewelry."
+ },
+ "rings_02": {
+  "file": "closet/12_accessories/rings/rings_02.jpg",
+  "category": "accessories",
+  "item": "rings",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "gold pearl ring",
+  "colors": [
+   "cream pearl",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "pearl and polished gold-tone metal",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "elegant",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes with a silk slip dress, a crisp white shirt or a fine knit, alongside delicate gold jewelry."
+ },
+ "robe_kimono_01": {
+  "file": "closet/08_loungewear/robe_kimono/robe_kimono_01.jpg",
+  "category": "loungewear",
+  "item": "robe_kimono",
+  "occasions": [
+   "lounge"
+  ],
+  "name": "cream hooded terry bathrobe",
+  "colors": [
+   "cream"
+  ],
+  "pattern": "solid",
+  "material": "cotton terry cloth",
+  "formality": 1,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "cozy",
+   "minimal",
+   "relaxed",
+   "spa-like"
+  ],
+  "pairs_well_with": "Best worn at home over pajamas or a simple slip with plush slippers."
+ },
+ "running_trainers_01": {
+  "file": "closet/09_shoes/running_trainers/running_trainers_01.jpg",
+  "category": "shoes",
+  "item": "running_trainers",
+  "occasions": [
+   "gym",
+   "running"
+  ],
+  "name": "black and white Nike running shoes",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "breathable mesh with synthetic overlays and foam-rubber sole",
+  "formality": 1,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "sporty",
+   "athleisure",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes with black leggings and a sports bra or tank for workouts, or joggers and an oversized sweatshirt for casual errands."
+ },
+ "satin_slip_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/satin_slip_dress/satin_slip_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "satin_slip_dress",
+  "occasions": [
+   "date_night"
+  ],
+  "name": "pale peach mini slip dress",
+  "colors": [
+   "pale peach",
+   "nude"
+  ],
+  "pattern": "solid",
+  "material": "silk crepe, matte finish",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "90s",
+   "delicate",
+   "feminine"
+  ],
+  "pairs_well_with": "Layer it under an oversized blazer or chunky knit with strappy sandals or ankle boots, or wear it alone with delicate gold jewelry on warm nights."
+ },
+ "satin_slip_skirt_01": {
+  "file": "closet/03_skirts/satin_slip_skirt/satin_slip_skirt_01.jpg",
+  "category": "skirts",
+  "item": "satin_slip_skirt",
+  "occasions": [
+   "date_night"
+  ],
+  "name": "black satin A-line maxi skirt",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "silk-wool blend satin with a matte wool yoke",
+  "formality": 5,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "elegant",
+   "minimal",
+   "dramatic",
+   "romantic"
+  ],
+  "pairs_well_with": "Pairs well with a fitted black bodysuit or fine-knit top tucked in, plus strappy heels for a formal evening."
+ },
+ "sequin_party_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/sequin_party_dress/sequin_party_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "sequin_party_dress",
+  "occasions": [
+   "new_years",
+   "going_out"
+  ],
+  "name": "black and gold sequin mini dress",
+  "colors": [
+   "bronze gold",
+   "black"
+  ],
+  "pattern": "art deco geometric",
+  "material": "sequined mesh with jersey lining",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "glamorous",
+   "art deco",
+   "party",
+   "bold"
+  ],
+  "pairs_well_with": "Goes with black strappy heels, a simple black clutch and a sleek black coat or tuxedo blazer for a night out."
+ },
+ "sequin_party_top_01": {
+  "file": "closet/01_tops/sequin_party_top/sequin_party_top_01.jpg",
+  "category": "tops",
+  "item": "sequin_party_top",
+  "occasions": [
+   "going_out",
+   "new_years"
+  ],
+  "name": "silver sequin swing tank",
+  "colors": [
+   "silver",
+   "light grey",
+   "cream"
+  ],
+  "pattern": "allover sequin embellishment",
+  "material": "sequinned mesh with grey lining",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "glam",
+   "party",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes with high-waisted black trousers, a leather mini skirt or dark skinny jeans, plus strappy heels and a sharp blazer."
+ },
+ "sheath_work_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/sheath_work_dress/sheath_work_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "sheath_work_dress",
+  "occasions": [
+   "work"
+  ],
+  "name": "blush ribbed pencil dress",
+  "colors": [
+   "blush beige",
+   "dusty pink"
+  ],
+  "pattern": "solid",
+  "material": "ribbed stretch ponte knit",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "polished",
+   "feminine",
+   "tailored",
+   "minimal"
+  ],
+  "pairs_well_with": "Pairs well with nude or black pumps, a tailored blazer, and a structured tote for the office."
+ },
+ "shirt_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/shirt_dress/shirt_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "shirt_dress",
+  "occasions": [
+   "work",
+   "casual"
+  ],
+  "name": "black and white striped shirt dress",
+  "colors": [
+   "white",
+   "black"
+  ],
+  "pattern": "vertical stripe",
+  "material": "lightweight viscose or silk-blend twill",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "modern",
+   "menswear-inspired",
+   "polished"
+  ],
+  "pairs_well_with": "Goes well with black ankle boots or loafers and a leather jacket, or layered open-collared over slim black trousers."
+ },
+ "shoulder_bag_01": {
+  "file": "closet/11_bags/shoulder_bag/shoulder_bag_01.jpg",
+  "category": "bags",
+  "item": "shoulder_bag",
+  "occasions": [
+   "everyday"
+  ],
+  "name": "tan leather studded saddle bag",
+  "colors": [
+   "luggage tan",
+   "cognac brown",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "pebbled leather",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "bohemian",
+   "classic",
+   "casual-chic"
+  ],
+  "pairs_well_with": "Goes well with denim, white tees, floral midi dresses, camel or cream knits, and brown ankle boots."
+ },
+ "silk_camisole_01": {
+  "file": "closet/01_tops/silk_camisole/silk_camisole_01.jpg",
+  "category": "tops",
+  "item": "silk_camisole",
+  "occasions": [
+   "date_night",
+   "layering"
+  ],
+  "name": "black strappy-back V-neck cami",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton-blend knit",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "edgy",
+   "sexy"
+  ],
+  "pairs_well_with": "Goes with high-waisted jeans or a slip skirt, with a loose blazer or leather jacket that can come off to show the strappy back."
+ },
+ "silk_camisole_02": {
+  "file": "closet/01_tops/silk_camisole/silk_camisole_02.jpg",
+  "category": "tops",
+  "item": "silk_camisole",
+  "occasions": [
+   "date_night",
+   "layering"
+  ],
+  "name": "dusty purple velvet cami",
+  "colors": [
+   "dusty purple",
+   "plum grey",
+   "sheer lilac grey"
+  ],
+  "pattern": "solid",
+  "material": "velvet with sheer mesh trim",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "romantic",
+   "edgy",
+   "slinky",
+   "90s"
+  ],
+  "pairs_well_with": "Wear it with black slim trousers or dark straight-leg jeans, a leather jacket or oversized blazer, and heeled ankle boots."
+ },
+ "silk_satin_blouse_01": {
+  "file": "closet/01_tops/silk_satin_blouse/silk_satin_blouse_01.jpg",
+  "category": "tops",
+  "item": "silk_satin_blouse",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "nude sheer ruffled blouse",
+  "colors": [
+   "nude beige",
+   "blush tan"
+  ],
+  "pattern": "solid",
+  "material": "sheer silk chiffon",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "romantic",
+   "feminine",
+   "bohemian",
+   "elegant"
+  ],
+  "pairs_well_with": "Layer it over a nude camisole and tuck into high-waisted black tailored trousers, a leather skirt, or slim dark jeans with heels."
+ },
+ "silk_satin_blouse_02": {
+  "file": "closet/01_tops/silk_satin_blouse/silk_satin_blouse_02.jpg",
+  "category": "tops",
+  "item": "silk_satin_blouse",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "deep red silk tee",
+  "colors": [
+   "deep red"
+  ],
+  "pattern": "solid",
+  "material": "silk crepe",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "polished",
+   "relaxed"
+  ],
+  "pairs_well_with": "Works half-tucked into dark straight-leg jeans or black tailored trousers, or layered under a black blazer."
+ },
+ "silk_satin_blouse_03": {
+  "file": "closet/01_tops/silk_satin_blouse/silk_satin_blouse_03.jpg",
+  "category": "tops",
+  "item": "silk_satin_blouse",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "black sleeveless crop top",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "structured silk or crepe, matte finish",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "modern",
+   "sleek"
+  ],
+  "pairs_well_with": "Goes well with high-waisted tailored trousers, a midi skirt, or high-rise jeans with a blazer on top."
+ },
+ "silk_satin_blouse_04": {
+  "file": "closet/01_tops/silk_satin_blouse/silk_satin_blouse_04.jpg",
+  "category": "tops",
+  "item": "silk_satin_blouse",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "camel satin V-neck sleeveless top",
+  "colors": [
+   "camel",
+   "tan"
+  ],
+  "pattern": "solid",
+  "material": "silk satin",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "elegant",
+   "relaxed"
+  ],
+  "pairs_well_with": "Goes with tailored black trousers, cream wide-leg pants or straight-leg jeans, and layers easily under a blazer."
+ },
+ "silk_satin_blouse_05": {
+  "file": "closet/01_tops/silk_satin_blouse/silk_satin_blouse_05.jpg",
+  "category": "tops",
+  "item": "silk_satin_blouse",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "dark green draped sleeveless top",
+  "colors": [
+   "dark forest green",
+   "deep teal green"
+  ],
+  "pattern": "solid",
+  "material": "matte crepe with silk satin panels",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "elegant",
+   "minimal",
+   "polished",
+   "modern"
+  ],
+  "pairs_well_with": "Pairs well with tailored black trousers or a sleek pencil skirt, plus heels and simple gold jewelry."
+ },
+ "silk_satin_blouse_06": {
+  "file": "closet/01_tops/silk_satin_blouse/silk_satin_blouse_06.jpg",
+  "category": "tops",
+  "item": "silk_satin_blouse",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "blush and beige wrap-front silk cami",
+  "colors": [
+   "pale blush",
+   "warm beige"
+  ],
+  "pattern": "color block",
+  "material": "silk crepe de chine",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "minimal",
+   "feminine",
+   "romantic"
+  ],
+  "pairs_well_with": "Goes with high-waisted jeans or tailored trousers, and layers easily under a blazer for evenings out."
+ },
+ "silk_scarf_01": {
+  "file": "closet/12_accessories/silk_scarf/silk_scarf_01.jpg",
+  "category": "accessories",
+  "item": "silk_scarf",
+  "occasions": [
+   "work",
+   "fall"
+  ],
+  "name": "ivory and black Fendi logo silk scarf",
+  "colors": [
+   "ivory",
+   "black"
+  ],
+  "pattern": "graphic logo and belt-strap print with contrast stitched border",
+  "material": "silk twill",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "polished",
+   "graphic",
+   "luxe"
+  ],
+  "pairs_well_with": "Knot it at the neck with a crisp white shirt or black knit and tailored trousers, or tie it onto a black leather bag."
+ },
+ "skinny_jeans_blue_01": {
+  "file": "closet/02_pants/skinny_jeans_blue/skinny_jeans_blue_01.jpg",
+  "category": "pants",
+  "item": "skinny_jeans_blue",
+  "occasions": [
+   "casual",
+   "essentials"
+  ],
+  "name": "light blue high-waist skinny jeans",
+  "colors": [
+   "light wash denim",
+   "blue"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "casual",
+   "minimal",
+   "fitted",
+   "retro"
+  ],
+  "pairs_well_with": "Goes well with a cropped tee or tucked-in bodysuit, an oversized blazer or leather jacket, and ankle boots or white sneakers."
+ },
+ "skinny_jeans_blue_02": {
+  "file": "closet/02_pants/skinny_jeans_blue/skinny_jeans_blue_02.jpg",
+  "category": "pants",
+  "item": "skinny_jeans_blue",
+  "occasions": [
+   "casual",
+   "essentials"
+  ],
+  "name": "dark blue super skinny jeans",
+  "colors": [
+   "dark wash denim",
+   "medium blue fading"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "sleek",
+   "casual",
+   "minimal"
+  ],
+  "pairs_well_with": "Goes well with an oversized knit or slouchy blazer and ankle boots to balance the slim leg."
+ },
+ "slides_01": {
+  "file": "closet/09_shoes/slides/slides_01.jpg",
+  "category": "shoes",
+  "item": "slides",
+  "occasions": [
+   "summer",
+   "gym"
+  ],
+  "name": "white patent two-strap slides",
+  "colors": [
+   "white",
+   "gold",
+   "tan"
+  ],
+  "pattern": "solid",
+  "material": "patent faux leather with suede-lined cork footbed",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "casual",
+   "minimal",
+   "polished",
+   "sporty"
+  ],
+  "pairs_well_with": "Goes with breezy linen trousers, denim shorts, or a simple slip dress, especially with gold jewelry to echo the buckles."
+ },
+ "slippers_01": {
+  "file": "closet/08_loungewear/slippers/slippers_01.jpg",
+  "category": "loungewear",
+  "item": "slippers",
+  "occasions": [
+   "lounge"
+  ],
+  "name": "pale pink shearling slippers",
+  "colors": [
+   "pale pink",
+   "cream"
+  ],
+  "pattern": "subtle snake-embossed texture",
+  "material": "textured suede or leather with shearling lining and cuff",
+  "formality": 1,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "cozy",
+   "feminine",
+   "casual"
+  ],
+  "pairs_well_with": "Goes with cream or grey knit lounge sets, soft joggers, leggings and an oversized sweater or robe."
+ },
+ "snow_boots_01": {
+  "file": "closet/09_shoes/snow_boots/snow_boots_01.jpg",
+  "category": "shoes",
+  "item": "snow_boots",
+  "occasions": [
+   "winter",
+   "snow"
+  ],
+  "name": "chestnut suede shearling ankle boots with bow",
+  "colors": [
+   "chestnut tan",
+   "pale pinkish beige"
+  ],
+  "pattern": "solid",
+  "material": "suede with shearling lining",
+  "formality": 2,
+  "warmth": 5,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "cozy",
+   "casual",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes well with leggings or slim jeans, an oversized knit sweater and a camel or cream puffer coat."
+ },
+ "sports_bra_01": {
+  "file": "closet/07_activewear/sports_bra/sports_bra_01.jpg",
+  "category": "activewear",
+  "item": "sports_bra",
+  "occasions": [
+   "gym",
+   "yoga"
+  ],
+  "name": "white Nike sports bra with black trim",
+  "colors": [
+   "white",
+   "black"
+  ],
+  "pattern": "solid with contrast trim",
+  "material": "stretch polyester-spandex knit",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "sporty",
+   "minimal",
+   "athleisure"
+  ],
+  "pairs_well_with": "Goes with black high-waisted leggings or bike shorts, plus a zip-up hoodie or oversized tee layered on top."
+ },
+ "sports_bra_02": {
+  "file": "closet/07_activewear/sports_bra/sports_bra_02.jpg",
+  "category": "activewear",
+  "item": "sports_bra",
+  "occasions": [
+   "gym",
+   "yoga"
+  ],
+  "name": "slate navy strappy sports bra",
+  "colors": [
+   "heathered slate navy",
+   "purple-grey"
+  ],
+  "pattern": "heathered marl with tonal letter graphic on the underband",
+  "material": "seamless stretch nylon-spandex knit",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "sporty",
+   "athleisure",
+   "strappy"
+  ],
+  "pairs_well_with": "Goes with high-waisted black or matching navy leggings, a zip hoodie or slouchy open-back tank, and clean sneakers."
+ },
+ "sports_bra_03": {
+  "file": "closet/07_activewear/sports_bra/sports_bra_03.jpg",
+  "category": "activewear",
+  "item": "sports_bra",
+  "occasions": [
+   "gym",
+   "yoga"
+  ],
+  "name": "coral pink strappy sports bra",
+  "colors": [
+   "coral pink",
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "stretch polyester-spandex jersey",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "sporty",
+   "strappy",
+   "athleisure"
+  ],
+  "pairs_well_with": "Goes with black high-waisted leggings or running shorts, plus a loose tank or zip-up hoodie that shows off the crossed back straps."
+ },
+ "statement_heels_01": {
+  "file": "closet/09_shoes/statement_heels/statement_heels_01.jpg",
+  "category": "shoes",
+  "item": "statement_heels",
+  "occasions": [
+   "going_out",
+   "date_night"
+  ],
+  "name": "gold metallic ankle-strap stiletto sandals",
+  "colors": [
+   "gold",
+   "black"
+  ],
+  "pattern": "lizard-embossed",
+  "material": "metallic embossed leather",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "glamorous",
+   "sleek",
+   "sexy",
+   "statement"
+  ],
+  "pairs_well_with": "Pairs well with a black slip dress, a sharp tuxedo blazer, or cropped straight-leg jeans and a silk camisole for a night out."
+ },
+ "straight_leg_jeans_01": {
+  "file": "closet/02_pants/straight_leg_jeans/straight_leg_jeans_01.jpg",
+  "category": "pants",
+  "item": "straight_leg_jeans",
+  "occasions": [
+   "casual",
+   "essentials"
+  ],
+  "name": "light wash straight-leg jeans",
+  "colors": [
+   "light wash denim"
+  ],
+  "pattern": "solid",
+  "material": "cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "classic",
+   "vintage-inspired",
+   "minimal",
+   "effortless"
+  ],
+  "pairs_well_with": "Goes with a tucked-in white tee or fitted black tank, an oversized blazer, and loafers or ankle boots."
+ },
+ "straight_leg_jeans_02": {
+  "file": "closet/02_pants/straight_leg_jeans/straight_leg_jeans_02.jpg",
+  "category": "pants",
+  "item": "straight_leg_jeans",
+  "occasions": [
+   "casual",
+   "essentials"
+  ],
+  "name": "dark wash skinny jeans",
+  "colors": [
+   "dark wash denim",
+   "indigo blue"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "minimal",
+   "casual"
+  ],
+  "pairs_well_with": "Goes well with a tucked-in white tee or chunky knit, a blazer or leather jacket, and ankle boots or loafers."
+ },
+ "straight_leg_jeans_03": {
+  "file": "closet/02_pants/straight_leg_jeans/straight_leg_jeans_03.jpg",
+  "category": "pants",
+  "item": "straight_leg_jeans",
+  "occasions": [
+   "casual",
+   "essentials"
+  ],
+  "name": "black slim straight jeans",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "sleek",
+   "edgy",
+   "classic"
+  ],
+  "pairs_well_with": "Goes with nearly anything, from a white tee and leather jacket to an oversized knit or blazer with ankle boots."
+ },
+ "straight_leg_jeans_04": {
+  "file": "closet/02_pants/straight_leg_jeans/straight_leg_jeans_04.jpg",
+  "category": "pants",
+  "item": "straight_leg_jeans",
+  "occasions": [
+   "casual",
+   "essentials"
+  ],
+  "name": "light wash straight leg jeans",
+  "colors": [
+   "light wash denim",
+   "faded blue"
+  ],
+  "pattern": "solid",
+  "material": "cotton denim",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "casual",
+   "vintage-inspired",
+   "effortless"
+  ],
+  "pairs_well_with": "Goes well with a fitted white tee or tucked-in button-down, a blazer, and loafers, ankle boots or white sneakers."
+ },
+ "strappy_heeled_sandals_01": {
+  "file": "closet/09_shoes/strappy_heeled_sandals/strappy_heeled_sandals_01.jpg",
+  "category": "shoes",
+  "item": "strappy_heeled_sandals",
+  "occasions": [
+   "date_night",
+   "going_out"
+  ],
+  "name": "black heeled sandals with gold ankle strap",
+  "colors": [
+   "black",
+   "gold"
+  ],
+  "pattern": "solid",
+  "material": "faux suede with metal ankle plate",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "sleek",
+   "glamorous",
+   "feminine",
+   "minimal"
+  ],
+  "pairs_well_with": "Great with a little black dress, a satin slip dress, or cropped tailored trousers and gold jewelry for a night out."
+ },
+ "straw_beach_bag_01": {
+  "file": "closet/11_bags/straw_beach_bag/straw_beach_bag_01.jpg",
+  "category": "bags",
+  "item": "straw_beach_bag",
+  "occasions": [
+   "summer",
+   "beach"
+  ],
+  "name": "natural straw tote with tassel charm",
+  "colors": [
+   "natural straw",
+   "tan",
+   "multicolor accents"
+  ],
+  "pattern": "solid with textured crochet stripes",
+  "material": "woven raffia with suede fringe tassel and beaded mirror charm",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "bohemian",
+   "beachy",
+   "relaxed",
+   "artisanal"
+  ],
+  "pairs_well_with": "Goes with breezy sundresses, white linen, denim shorts and flat leather sandals for beach days or summer weekends."
+ },
+ "straw_sun_hat_01": {
+  "file": "closet/10_hats/straw_sun_hat/straw_sun_hat_01.jpg",
+  "category": "hats",
+  "item": "straw_sun_hat",
+  "occasions": [
+   "summer",
+   "beach"
+  ],
+  "name": "natural straw sun hat with plaid bow",
+  "colors": [
+   "natural straw",
+   "pale pink",
+   "light grey"
+  ],
+  "pattern": "solid straw with plaid ribbon",
+  "material": "woven paper straw with cotton ribbon",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "romantic",
+   "classic",
+   "preppy",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes with linen sundresses, white cotton separates, and flat leather sandals for beach days or picnics in the park."
+ },
+ "striped_button_down_01": {
+  "file": "closet/01_tops/striped_button_down/striped_button_down_01.jpg",
+  "category": "tops",
+  "item": "striped_button_down",
+  "occasions": [
+   "work",
+   "casual"
+  ],
+  "name": "blue striped contrast-collar shirt",
+  "colors": [
+   "blue",
+   "white"
+  ],
+  "pattern": "vertical stripe",
+  "material": "cotton poplin",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "preppy",
+   "classic",
+   "menswear-inspired",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with tailored navy or black trousers, white or straight-leg jeans, and loafers, or layered under a blazer or crewneck knit."
+ },
+ "striped_button_down_02": {
+  "file": "closet/01_tops/striped_button_down/striped_button_down_02.jpg",
+  "category": "tops",
+  "item": "striped_button_down",
+  "occasions": [
+   "work",
+   "casual"
+  ],
+  "name": "blue striped oversized button-down",
+  "colors": [
+   "medium blue",
+   "white",
+   "light grey"
+  ],
+  "pattern": "wide vertical stripe",
+  "material": "cotton chambray",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "classic",
+   "preppy",
+   "relaxed",
+   "menswear-inspired"
+  ],
+  "pairs_well_with": "Goes well half-tucked into white or straight-leg jeans, with tailored trousers and loafers, or worn open over a white tank and shorts."
+ },
+ "stud_earrings_01": {
+  "file": "closet/12_accessories/stud_earrings/stud_earrings_01.jpg",
+  "category": "accessories",
+  "item": "stud_earrings",
+  "occasions": [
+   "essentials",
+   "work"
+  ],
+  "name": "gold crystal ball stud earrings",
+  "colors": [
+   "gold",
+   "clear crystal"
+  ],
+  "pattern": "half polished, half pav\u00e9 crystal",
+  "material": "gold-tone metal with clear crystals",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "polished",
+   "classic",
+   "glam"
+  ],
+  "pairs_well_with": "Dresses up a silk blouse, blazer or little black dress, and adds a bit of sparkle to a simple knit and jeans."
+ },
+ "stud_earrings_02": {
+  "file": "closet/12_accessories/stud_earrings/stud_earrings_02.jpg",
+  "category": "accessories",
+  "item": "stud_earrings",
+  "occasions": [
+   "essentials",
+   "work"
+  ],
+  "name": "diamond stud earrings",
+  "colors": [
+   "silver",
+   "clear white"
+  ],
+  "pattern": "solid",
+  "material": "white gold with round diamonds",
+  "formality": 4,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "elegant",
+   "minimal",
+   "polished"
+  ],
+  "pairs_well_with": "Goes with nearly everything, from a white tee and jeans to a tailored blazer or a little black dress, especially alongside other silver-toned jewelry."
+ },
+ "sunglasses_01": {
+  "file": "closet/12_accessories/sunglasses/sunglasses_01.jpg",
+  "category": "accessories",
+  "item": "sunglasses",
+  "occasions": [
+   "summer",
+   "everyday"
+  ],
+  "name": "chunky black square sunglasses",
+  "colors": [
+   "black",
+   "dark grey"
+  ],
+  "pattern": "solid",
+  "material": "glossy acetate with grey tinted lenses",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "bold",
+   "edgy",
+   "minimal",
+   "retro"
+  ],
+  "pairs_well_with": "Goes with nearly everything, from a white tee and straight-leg jeans to a black leather jacket or a tailored camel coat."
+ },
+ "sunglasses_02": {
+  "file": "closet/12_accessories/sunglasses/sunglasses_02.jpg",
+  "category": "accessories",
+  "item": "sunglasses",
+  "occasions": [
+   "summer",
+   "everyday"
+  ],
+  "name": "round metal sunglasses",
+  "colors": [
+   "gunmetal",
+   "dark green",
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "metal frame with glass lenses",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "retro",
+   "bohemian",
+   "minimal",
+   "cool"
+  ],
+  "pairs_well_with": "Goes with a white tee and vintage denim, a leather jacket, or a breezy slip dress for an easy retro touch."
+ },
+ "sweater_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/sweater_dress/sweater_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "sweater_dress",
+  "occasions": [
+   "winter",
+   "casual"
+  ],
+  "name": "charcoal flounce-hem midi dress",
+  "colors": [
+   "charcoal grey"
+  ],
+  "pattern": "solid",
+  "material": "heathered ponte or cotton-blend jersey knit",
+  "formality": 4,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "feminine",
+   "polished",
+   "minimal",
+   "classic"
+  ],
+  "pairs_well_with": "Works with black heeled ankle boots or pointed pumps, a tailored wool coat and simple gold jewelry."
+ },
+ "t_shirt_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/t_shirt_dress/t_shirt_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "t_shirt_dress",
+  "occasions": [
+   "casual",
+   "summer"
+  ],
+  "name": "navy striped t-shirt dress",
+  "colors": [
+   "navy",
+   "white"
+  ],
+  "pattern": "horizontal stripe",
+  "material": "cotton jersey",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "nautical",
+   "casual",
+   "classic",
+   "fitted"
+  ],
+  "pairs_well_with": "Goes well with white sneakers and a denim jacket, or tan sandals and a straw bag in summer."
+ },
+ "tailored_trousers_01": {
+  "file": "closet/02_pants/tailored_trousers/tailored_trousers_01.jpg",
+  "category": "pants",
+  "item": "tailored_trousers",
+  "occasions": [
+   "work"
+  ],
+  "name": "camel high-waisted tapered trousers",
+  "colors": [
+   "camel",
+   "tan"
+  ],
+  "pattern": "solid",
+  "material": "wool gabardine",
+  "formality": 4,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "tailored",
+   "minimal",
+   "classic",
+   "polished"
+  ],
+  "pairs_well_with": "Goes well with a tucked-in white shirt or fine black knit, a structured blazer, and loafers or pointed heels that show off the cuffed hem."
+ },
+ "tailored_trousers_02": {
+  "file": "closet/02_pants/tailored_trousers/tailored_trousers_02.jpg",
+  "category": "pants",
+  "item": "tailored_trousers",
+  "occasions": [
+   "work"
+  ],
+  "name": "black side-stripe trousers",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "pattern": "side stripe",
+  "material": "woven polyester crepe",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "sporty",
+   "modern",
+   "tailored"
+  ],
+  "pairs_well_with": "Goes with a tucked-in white tee or fitted black knit, plus a blazer and either sleek sneakers or pointed heels."
+ },
+ "tights_01": {
+  "file": "closet/12_accessories/tights/tights_01.jpg",
+  "category": "accessories",
+  "item": "tights",
+  "occasions": [
+   "winter",
+   "work"
+  ],
+  "name": "black opaque tights",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "nylon-spandex knit",
+  "formality": 3,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "versatile"
+  ],
+  "pairs_well_with": "Layer under mini skirts, sweater dresses or tailored shorts with ankle boots or loafers and a wool coat."
+ },
+ "tights_02": {
+  "file": "closet/12_accessories/tights/tights_02.jpg",
+  "category": "accessories",
+  "item": "tights",
+  "occasions": [
+   "winter",
+   "work"
+  ],
+  "name": "black diamond-pattern tights",
+  "colors": [
+   "black"
+  ],
+  "pattern": "diamond lattice",
+  "material": "semi-opaque nylon-spandex knit",
+  "formality": 3,
+  "warmth": 2,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "classic",
+   "edgy",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes well with a solid mini skirt or little black dress, ankle boots or loafers, and a chunky knit or tailored coat."
+ },
+ "trench_coat_01": {
+  "file": "closet/06_coats_jackets/trench_coat/trench_coat_01.jpg",
+  "category": "coats_jackets",
+  "item": "trench_coat",
+  "occasions": [
+   "work",
+   "spring",
+   "rain"
+  ],
+  "name": "beige belted trench coat with black piping",
+  "colors": [
+   "beige",
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "cotton-blend gabardine",
+  "formality": 3,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall"
+  ],
+  "style": [
+   "classic",
+   "polished",
+   "tailored",
+   "modern"
+  ],
+  "pairs_well_with": "Layer it over a fine knit with slim black trousers or straight-leg jeans and black ankle boots or loafers to echo the dark piping and buttons."
+ },
+ "turtleneck_01": {
+  "file": "closet/01_tops/turtleneck/turtleneck_01.jpg",
+  "category": "tops",
+  "item": "turtleneck",
+  "occasions": [
+   "work",
+   "winter"
+  ],
+  "name": "cream turtleneck sweater",
+  "colors": [
+   "cream"
+  ],
+  "pattern": "solid",
+  "material": "cashmere or fine wool knit",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "polished"
+  ],
+  "pairs_well_with": "Tuck it into tailored trousers, straight-leg jeans or a midi skirt, and layer a camel or black wool coat on top."
+ },
+ "turtleneck_02": {
+  "file": "closet/01_tops/turtleneck/turtleneck_02.jpg",
+  "category": "tops",
+  "item": "turtleneck",
+  "occasions": [
+   "work",
+   "winter"
+  ],
+  "name": "black relaxed turtleneck top",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "brushed cotton-blend jersey",
+  "formality": 2,
+  "warmth": 3,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "minimal",
+   "relaxed",
+   "classic"
+  ],
+  "pairs_well_with": "Goes well with straight-leg jeans, tailored trousers or a slip skirt, and layers easily under a wool coat."
+ },
+ "turtleneck_03": {
+  "file": "closet/01_tops/turtleneck/turtleneck_03.jpg",
+  "category": "tops",
+  "item": "turtleneck",
+  "occasions": [
+   "work",
+   "winter"
+  ],
+  "name": "camel chunky turtleneck sweater",
+  "colors": [
+   "camel",
+   "oatmeal beige"
+  ],
+  "pattern": "solid",
+  "material": "cashmere knit",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "minimal",
+   "cozy",
+   "preppy"
+  ],
+  "pairs_well_with": "Goes well with straight-leg jeans, cream trousers or a satin midi skirt, layered under a wool coat with ankle or knee-high boots."
+ },
+ "turtleneck_04": {
+  "file": "closet/01_tops/turtleneck/turtleneck_04.jpg",
+  "category": "tops",
+  "item": "turtleneck",
+  "occasions": [
+   "work",
+   "winter"
+  ],
+  "name": "grey chunky knit turtleneck sweater",
+  "colors": [
+   "heather grey",
+   "charcoal grey"
+  ],
+  "pattern": "solid",
+  "material": "wool knit",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "cozy",
+   "relaxed",
+   "classic"
+  ],
+  "pairs_well_with": "Goes well with slim jeans, tailored trousers or a satin midi skirt, plus ankle boots and a long wool coat."
+ },
+ "turtleneck_05": {
+  "file": "closet/01_tops/turtleneck/turtleneck_05.jpg",
+  "category": "tops",
+  "item": "turtleneck",
+  "occasions": [
+   "work",
+   "winter"
+  ],
+  "name": "light blue cashmere turtleneck",
+  "colors": [
+   "heathered light blue"
+  ],
+  "pattern": "solid",
+  "material": "cashmere knit",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter",
+   "spring"
+  ],
+  "style": [
+   "classic",
+   "minimal",
+   "preppy"
+  ],
+  "pairs_well_with": "Goes well with dark or white jeans, grey tailored trousers, or a camel or navy wool coat."
+ },
+ "umbrella_01": {
+  "file": "closet/12_accessories/umbrella/umbrella_01.jpg",
+  "category": "accessories",
+  "item": "umbrella",
+  "occasions": [
+   "rain"
+  ],
+  "name": "black logo-lined compact umbrella",
+  "colors": [
+   "charcoal black",
+   "black",
+   "white"
+  ],
+  "pattern": "solid exterior with white geometric logo print lining",
+  "material": "woven polyester canopy with metal frame and plastic handle",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "polished",
+   "urban",
+   "graphic"
+  ],
+  "pairs_well_with": "Goes with a black or beige trench, tailored trousers and ankle boots for rainy city commutes."
+ },
+ "utility_military_jacket_01": {
+  "file": "closet/06_coats_jackets/utility_military_jacket/utility_military_jacket_01.jpg",
+  "category": "coats_jackets",
+  "item": "utility_military_jacket",
+  "occasions": [
+   "fall",
+   "casual"
+  ],
+  "name": "olive green hooded utility parka",
+  "colors": [
+   "olive green",
+   "silver"
+  ],
+  "pattern": "solid with a faded graphic print visible at the inside back",
+  "material": "lightweight cotton twill",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "fall"
+  ],
+  "style": [
+   "utility",
+   "casual",
+   "edgy",
+   "relaxed"
+  ],
+  "pairs_well_with": "Layer it open over a white or striped tee with skinny jeans and ankle boots or white sneakers."
+ },
+ "wallet_01": {
+  "file": "closet/11_bags/wallet/wallet_01.jpg",
+  "category": "bags",
+  "item": "wallet",
+  "occasions": [
+   "essentials"
+  ],
+  "name": "black quilted long wallet",
+  "colors": [
+   "black",
+   "red"
+  ],
+  "pattern": "diamond quilted",
+  "material": "pebbled faux leather",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "polished",
+   "ladylike"
+  ],
+  "pairs_well_with": "Doubles as a slim clutch with a little black dress, or adds polish to jeans, a blazer and ballet flats."
+ },
+ "watch_01": {
+  "file": "closet/12_accessories/watch/watch_01.jpg",
+  "category": "accessories",
+  "item": "watch",
+  "occasions": [
+   "work",
+   "everyday"
+  ],
+  "name": "blush leather rose gold watch",
+  "colors": [
+   "blush peach",
+   "rose gold",
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "leather strap with rose gold-tone metal case",
+  "formality": 3,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "feminine",
+   "classic"
+  ],
+  "pairs_well_with": "Goes with soft neutrals, white blouses, floral dresses and other rose gold jewelry."
+ },
+ "weekender_duffel_01": {
+  "file": "closet/11_bags/weekender_duffel/weekender_duffel_01.jpg",
+  "category": "bags",
+  "item": "weekender_duffel",
+  "occasions": [
+   "gym",
+   "weekend",
+   "travel"
+  ],
+  "name": "black leather Givenchy Antigona bag",
+  "colors": [
+   "black",
+   "silver"
+  ],
+  "pattern": "solid",
+  "material": "grained leather",
+  "formality": 4,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "structured",
+   "minimal",
+   "edgy",
+   "polished"
+  ],
+  "pairs_well_with": "Works with tailored coats, blazers and trousers for the office, or with straight-leg jeans and ankle boots on the weekend."
+ },
+ "white_button_down_shirt_01": {
+  "file": "closet/01_tops/white_button_down_shirt/white_button_down_shirt_01.jpg",
+  "category": "tops",
+  "item": "white_button_down_shirt",
+  "occasions": [
+   "work",
+   "essentials"
+  ],
+  "name": "white button-down shirt",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "cotton poplin",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "minimal",
+   "polished"
+  ],
+  "pairs_well_with": "Tuck it into tailored trousers or a pencil skirt for the office, or wear it loose with straight-leg jeans and loafers."
+ },
+ "white_button_down_shirt_02": {
+  "file": "closet/01_tops/white_button_down_shirt/white_button_down_shirt_02.jpg",
+  "category": "tops",
+  "item": "white_button_down_shirt",
+  "occasions": [
+   "work",
+   "essentials"
+  ],
+  "name": "white button-down shirt",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "cotton poplin",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "tailored",
+   "polished"
+  ],
+  "pairs_well_with": "Tuck it into tailored black trousers or a pencil skirt for work, or wear it loose with straight-leg jeans and loafers."
+ },
+ "white_jeans_01": {
+  "file": "closet/02_pants/white_jeans/white_jeans_01.jpg",
+  "category": "pants",
+  "item": "white_jeans",
+  "occasions": [
+   "summer",
+   "brunch"
+  ],
+  "name": "white raw hem skinny jeans",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "stretch cotton denim",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "casual",
+   "minimal",
+   "modern"
+  ],
+  "pairs_well_with": "Goes well with a breton stripe tee, a chambray shirt or a slouchy neutral knit, plus tan sandals or ankle boots."
+ },
+ "white_sneakers_01": {
+  "file": "closet/09_shoes/white_sneakers/white_sneakers_01.jpg",
+  "category": "shoes",
+  "item": "white_sneakers",
+  "occasions": [
+   "casual",
+   "essentials"
+  ],
+  "name": "white leather sneakers with neon yellow heel",
+  "colors": [
+   "white",
+   "neon yellow"
+  ],
+  "pattern": "solid",
+  "material": "smooth leather with rubber sole",
+  "formality": 2,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "sporty",
+   "streetwear"
+  ],
+  "pairs_well_with": "Goes with straight-leg jeans, black trousers or a simple slip dress, with the neon heel as the one pop of color."
+ },
+ "white_tee_01": {
+  "file": "closet/01_tops/white_tee/white_tee_01.jpg",
+  "category": "tops",
+  "item": "white_tee",
+  "occasions": [
+   "essentials",
+   "casual"
+  ],
+  "name": "white cutout V-neck tee",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "slub cotton jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "casual",
+   "relaxed",
+   "feminine",
+   "boho"
+  ],
+  "pairs_well_with": "Goes easily with light wash jeans, denim shorts or a flowy midi skirt, plus simple sandals and a delicate necklace."
+ },
+ "white_tee_02": {
+  "file": "closet/01_tops/white_tee/white_tee_02.jpg",
+  "category": "tops",
+  "item": "white_tee",
+  "occasions": [
+   "essentials",
+   "casual"
+  ],
+  "name": "white V-neck pocket tee",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "lightweight cotton-modal jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "relaxed",
+   "classic"
+  ],
+  "pairs_well_with": "Goes easily with jeans, denim shorts or a slip skirt, and layers well under a blazer or leather jacket."
+ },
+ "white_tee_03": {
+  "file": "closet/01_tops/white_tee/white_tee_03.jpg",
+  "category": "tops",
+  "item": "white_tee",
+  "occasions": [
+   "essentials",
+   "casual"
+  ],
+  "name": "white slouchy slub tee",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "slub cotton jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "relaxed",
+   "classic"
+  ],
+  "pairs_well_with": "Half-tuck it into straight-leg jeans or a slip skirt, or layer it under a blazer or leather jacket."
+ },
+ "white_tee_04": {
+  "file": "closet/01_tops/white_tee/white_tee_04.jpg",
+  "category": "tops",
+  "item": "white_tee",
+  "occasions": [
+   "essentials",
+   "casual"
+  ],
+  "name": "white scoop neck tee",
+  "colors": [
+   "white"
+  ],
+  "pattern": "solid",
+  "material": "lightweight cotton jersey",
+  "formality": 2,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "minimal",
+   "classic",
+   "relaxed"
+  ],
+  "pairs_well_with": "Goes with nearly anything, from jeans and sneakers to a slip skirt or layered under a blazer or leather jacket."
+ },
+ "wide_leg_trousers_01": {
+  "file": "closet/02_pants/wide_leg_trousers/wide_leg_trousers_01.jpg",
+  "category": "pants",
+  "item": "wide_leg_trousers",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "ivory wide leg cuffed trousers",
+  "colors": [
+   "ivory"
+  ],
+  "pattern": "solid",
+  "material": "lightweight wool",
+  "formality": 4,
+  "warmth": 3,
+  "seasons": [
+   "spring",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "tailored",
+   "elegant",
+   "minimal",
+   "classic"
+  ],
+  "pairs_well_with": "Goes with a tucked-in silk blouse or fitted black knit, pointed heels and a camel coat or sharp blazer."
+ },
+ "wide_leg_trousers_02": {
+  "file": "closet/02_pants/wide_leg_trousers/wide_leg_trousers_02.jpg",
+  "category": "pants",
+  "item": "wide_leg_trousers",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "black high-waisted wide leg trousers",
+  "colors": [
+   "black"
+  ],
+  "pattern": "solid",
+  "material": "stretch crepe",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "elegant",
+   "minimal",
+   "tailored",
+   "dramatic"
+  ],
+  "pairs_well_with": "Pairs well with a fitted bodysuit, silk camisole or tucked-in blouse and strappy heels to show off the high waist."
+ },
+ "wool_blanket_scarf_01": {
+  "file": "closet/12_accessories/wool_blanket_scarf/wool_blanket_scarf_01.jpg",
+  "category": "accessories",
+  "item": "wool_blanket_scarf",
+  "occasions": [
+   "winter"
+  ],
+  "name": "light grey fringed wool scarf",
+  "colors": [
+   "light grey"
+  ],
+  "pattern": "solid",
+  "material": "brushed wool",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "minimal",
+   "scandinavian",
+   "cozy",
+   "classic"
+  ],
+  "pairs_well_with": "Drapes easily over a black, navy or camel wool coat with a simple knit, straight-leg jeans and ankle boots."
+ },
+ "wool_blanket_scarf_02": {
+  "file": "closet/12_accessories/wool_blanket_scarf/wool_blanket_scarf_02.jpg",
+  "category": "accessories",
+  "item": "wool_blanket_scarf",
+  "occasions": [
+   "winter"
+  ],
+  "name": "pink check cashmere scarf",
+  "colors": [
+   "pale pink",
+   "black",
+   "white",
+   "grey"
+  ],
+  "pattern": "oversized check",
+  "material": "cashmere",
+  "formality": 3,
+  "warmth": 4,
+  "seasons": [
+   "fall",
+   "winter"
+  ],
+  "style": [
+   "classic",
+   "preppy",
+   "polished",
+   "feminine"
+  ],
+  "pairs_well_with": "Drapes nicely over a black, grey or camel wool coat with a simple knit, dark jeans and ankle boots."
+ },
+ "workout_tank_01": {
+  "file": "closet/07_activewear/workout_tank/workout_tank_01.jpg",
+  "category": "activewear",
+  "item": "workout_tank",
+  "occasions": [
+   "gym"
+  ],
+  "name": "black 'I'd Rather Be Sleeping' racerback tank",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "pattern": "slogan graphic text",
+  "material": "lightweight cotton-blend jersey",
+  "formality": 1,
+  "warmth": 1,
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "style": [
+   "sporty",
+   "playful",
+   "laid-back"
+  ],
+  "pairs_well_with": "Goes with black leggings or bike shorts and sneakers for yoga, or with cutoff denim shorts for a lazy weekend."
+ },
+ "workout_tank_02": {
+  "file": "closet/07_activewear/workout_tank/workout_tank_02.jpg",
+  "category": "activewear",
+  "item": "workout_tank",
+  "occasions": [
+   "gym"
+  ],
+  "name": "heather grey open-back cropped tank",
+  "colors": [
+   "light heather grey"
+  ],
+  "pattern": "solid",
+  "material": "cotton-blend french terry",
+  "formality": 1,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "sporty",
+   "minimal",
+   "casual"
+  ],
+  "pairs_well_with": "Goes well with high-waisted black leggings or bike shorts, a sports bra that can show through the open back, and white sneakers."
+ },
+ "wrap_dress_01": {
+  "file": "closet/04_dresses_jumpsuits/wrap_dress/wrap_dress_01.jpg",
+  "category": "dresses_jumpsuits",
+  "item": "wrap_dress",
+  "occasions": [
+   "work",
+   "brunch"
+  ],
+  "name": "teal wrap maxi dress",
+  "colors": [
+   "teal blue"
+  ],
+  "pattern": "solid",
+  "material": "stretch viscose jersey",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "feminine",
+   "elegant",
+   "classic"
+  ],
+  "pairs_well_with": "Goes well with strappy metallic heels, delicate gold jewelry and a small clutch, or tan ankle boots and a cropped jacket for a more relaxed look."
+ },
+ "wrap_top_01": {
+  "file": "closet/01_tops/wrap_top/wrap_top_01.jpg",
+  "category": "tops",
+  "item": "wrap_top",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "cream bell-sleeve wrap blouse",
+  "colors": [
+   "cream"
+  ],
+  "pattern": "solid",
+  "material": "silk crepe",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "romantic",
+   "elegant",
+   "minimal",
+   "feminine"
+  ],
+  "pairs_well_with": "Goes with high-waisted tailored trousers, a sleek pencil skirt, or dark slim jeans and heels."
+ },
+ "wrap_top_02": {
+  "file": "closet/01_tops/wrap_top/wrap_top_02.jpg",
+  "category": "tops",
+  "item": "wrap_top",
+  "occasions": [
+   "work",
+   "date_night"
+  ],
+  "name": "ivory wrap peplum blouse",
+  "colors": [
+   "ivory"
+  ],
+  "pattern": "solid",
+  "material": "silk crepe",
+  "formality": 4,
+  "warmth": 2,
+  "seasons": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "style": [
+   "elegant",
+   "feminine",
+   "minimal",
+   "polished"
+  ],
+  "pairs_well_with": "Pairs well with tailored black trousers, a slim pencil skirt, or dark straight-leg jeans and heels."
+ }
+}

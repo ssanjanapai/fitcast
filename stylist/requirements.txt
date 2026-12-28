@@ -1,0 +1,4 @@
+anthropic>=2.25
+pillow
+pillow-heif        # iPhone HEIC photos in "my closet"
+rembg[cpu]          # background removal; downloads the u2net model (~176 MB) on first upload
