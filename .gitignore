@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Your own photos and catalog stay on your machine
+my_closet/
+
+# Generated looks
+outfits/
+
+# OS / editor
+.DS_Store
+.vscode/
