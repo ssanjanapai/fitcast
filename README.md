@@ -1,6 +1,8 @@
 # Fitcast
 
-**Your closet × the forecast.** Tell Fitcast where you're going, where and when, and it dresses you from clothes you already own, for the real weather, in any city on earth.
+**Your closet × the forecast.** Tell Fitcast what you're doing, where and when, and it dresses you from clothes you already own, for the real weather, in any city on earth.
+
+![Fitcast: the brief, with occasion, city and time chips](docs/hero.jpg)
 
 - **Weather-aware.** It checks the hourly forecast for the place and time (or guesses the hours from the occasion) and dresses for it: layers for a cold evening, no suede in the rain.
 - **Reads the vibe.** "Bottomless brunch" means lowkey but put-together; a temple visit in Bangkok means covered shoulders. Local dress norms and °C or °F to match.
@@ -8,6 +10,24 @@
 - **Full looks.** Each outfit comes back as a moodboard: every piece from shoes to jewelry, why it works, a styling tip, and a picture you can save.
 
 Built on Claude Opus 5.6 (styling and photo tagging) and [Open-Meteo](https://open-meteo.com/) (weather).
+
+## See it in action
+
+**The results.** Visiting temples, then lunch, in Bangkok. Fitcast reads the vibe ("respectful and breezy, polished enough for lunch"), checks the forecast (29 °C, strong sun) and covers shoulders and knees for the temples:
+
+![Two looks for a Bangkok temple visit, with the weather card](docs/results.jpg)
+
+**Every look is saved as a picture** you can keep or share:
+
+| First date at a wine bar, NYC, 7 pm | Temples then lunch, Bangkok | Office, Miami |
+|---|---|---|
+| ![Candlelight pleats](docs/look-wine-bar-date.jpg) | ![Crisp linen, easy trousers](docs/look-bangkok-temples.jpg) | ![Red silk, ivory trousers](docs/look-miami-office.jpg) |
+
+**Your own closet.** Drop in photos of your clothes; Fitcast cuts out the background, names and tags each piece, and shows what your closet still lacks. Tap a piece to edit it, or ✕ to delete it.
+
+![The my-closet tab: upload area, photo tips, category filters and tagged pieces](docs/closet.jpg)
+
+<sub>Screenshots use the demo closet's product photos.</sub>
 
 ## Quick start
 
@@ -35,6 +55,7 @@ Every image is a clean product photo, mostly on a white background, about 400px 
 fitcast/
 ├── stylist/                 the agent, the web server, weather and photo tagging
 ├── web/                     the front end (one HTML file)
+├── docs/                    screenshots and example looks for this README
 ├── my_closet/               your own uploaded clothes (not in git; created on first upload)
 ├── outfits/                 saved looks: a picture and a JSON record per run (not in git)
 ├── closet/                  everything she owns, one folder per category
