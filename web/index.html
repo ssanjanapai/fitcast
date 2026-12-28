@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fitcast. — your closet × the forecast</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2EEE3; --ink:#121212; --muted:#5d5a52;
+  --lime:#C8FF2E; --pink:#FF4FA3; --blush:#FFC4E1; --lilac:#CDBBFF; --sky:#A6E6FF; --orange:#FF7A1A;
+  --display:"Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --serif:"Instrument Serif", Georgia, serif;
+  --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+  --radius:22px; --border:2.5px solid var(--ink); --shadow:6px 6px 0 var(--ink);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink); font-family:var(--display); background:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--lime)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink); outline-offset:3px}
+.wrap{max-width:1240px; margin:0 auto; padding:0 20px}
+
+/* ---------- top bar ---------- */
+header.top{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:18px 0}
+.logo{font-weight:800; font-size:clamp(26px,3.4vw,34px); letter-spacing:-.04em; display:flex; align-items:center; gap:10px}
+.logo .dot{color:var(--pink)}
+.sticker{
+  display:inline-flex; align-items:center; gap:6px; font-family:var(--mono); font-size:12px; font-weight:600;
+  text-transform:uppercase; letter-spacing:.06em; padding:6px 12px; border:var(--border); border-radius:999px;
+  background:var(--lime); transform:rotate(-3deg); white-space:nowrap;
+}
+.sticker.pink{background:var(--pink); color:#fff; transform:rotate(2deg)}
+.sticker.lilac{background:var(--lilac); transform:rotate(-1.5deg)}
+.top-right{display:flex; gap:10px; align-items:center}
+@media (max-width:640px){.top-right .sticker.lilac{display:none}}
+
+/* ---------- hero + brief ---------- */
+.stage{display:grid; grid-template-columns:1.05fr 1fr; gap:40px; padding:46px 0 30px; align-items:start}
+@media (max-width:980px){.stage{grid-template-columns:minmax(0,1fr); gap:26px; padding-top:30px}}
+.stage > *{min-width:0}
+body{overflow-x:hidden}
+.hero h1{
+  font-size:clamp(54px,8.6vw,124px); line-height:.86; letter-spacing:-.055em; font-weight:800; margin:0 0 22px;
+}
+.hero h1 .serif{font-family:var(--serif); font-weight:400; font-style:italic; letter-spacing:-.02em}
+.hero h1 .hl{background:var(--lime); padding:0 .08em; border-radius:.12em; box-decoration-break:clone; -webkit-box-decoration-break:clone}
+.hero h1 #when-word{color:var(--pink); display:inline-block; transition:transform .25s}
+.hero p.lede{font-size:clamp(17px,1.6vw,20px); line-height:1.45; max-width:30em; color:var(--muted); margin:0 0 22px}
+.hero p.lede b{color:var(--ink)}
+.hero-stickers{display:flex; gap:10px; flex-wrap:wrap}
+.polaroids{position:relative; height:220px; margin-top:34px}
+@media (max-width:980px){.polaroids{display:none}}
+.polaroid{
+  position:absolute; width:150px; background:#fff; border:var(--border); border-radius:16px; padding:10px 10px 30px;
+  box-shadow:var(--shadow); transition:transform .3s cubic-bezier(.2,.9,.3,1.4);
+}
+.polaroid img{width:100%; aspect-ratio:1; object-fit:contain; display:block}
+.polaroid span{position:absolute; bottom:7px; left:12px; right:8px; font-family:var(--mono); font-size:10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.polaroid:hover{transform:rotate(0) scale(1.06) !important; z-index:3}
+
+.brief{background:#fff; border:var(--border); border-radius:var(--radius); box-shadow:10px 10px 0 var(--ink); padding:26px 24px 24px; position:relative}
+.brief .tab{position:absolute; top:-17px; left:22px}
+.field{margin-bottom:22px}
+.field:last-of-type{margin-bottom:26px}
+.label{display:flex; align-items:baseline; gap:10px; margin-bottom:10px}
+.label .num{font-family:var(--mono); font-size:12px; font-weight:600; background:var(--ink); color:var(--lime); border-radius:6px; padding:2px 7px}
+.label .txt{font-weight:800; font-size:21px; letter-spacing:-.025em}
+.label .opt{font-family:var(--serif); font-style:italic; color:var(--muted); font-size:17px}
+input[type=text], input[type=date], textarea{
+  width:100%; font:inherit; font-size:19px; font-weight:500; color:var(--ink); background:var(--paper);
+  border:var(--border); border-radius:16px; padding:13px 16px; outline:none; transition:box-shadow .15s, background .15s;
+}
+textarea{resize:vertical; min-height:62px; font-size:17px}
+input::placeholder, textarea::placeholder{color:#9a958a; font-weight:400}
+input:focus, textarea:focus{background:#fff; box-shadow:4px 4px 0 var(--pink)}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+.chip{
+  font:inherit; font-size:14.5px; font-weight:600; cursor:pointer; color:var(--ink); background:#fff;
+  border:2px solid var(--ink); border-radius:999px; padding:7px 13px; transition:transform .12s, background .12s, box-shadow .12s;
+}
+.chip:hover{transform:translateY(-2px) rotate(-1deg); box-shadow:3px 3px 0 var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink); color:var(--lime)}
+.chip.small{font-size:13px; padding:5px 11px}
+.row{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+@media (max-width:560px){.row{grid-template-columns:minmax(0,1fr)}}
+.inline-input{min-width:0}
+.inline-input input{min-width:0}
+.inline-input{display:flex; gap:8px; align-items:center; margin-top:10px}
+.inline-input input{font-size:15px; padding:9px 13px; border-radius:12px; border-width:2px}
+.inline-input span{font-family:var(--serif); font-style:italic; color:var(--muted); white-space:nowrap}
+.seg{display:inline-flex; border:var(--border); border-radius:999px; overflow:hidden; background:#fff}
+.seg button{font:inherit; font-weight:800; font-size:18px; width:54px; height:44px; border:0; background:transparent; cursor:pointer; color:var(--ink)}
+.seg button+button{border-left:2px solid var(--ink)}
+.seg button[aria-pressed=true]{background:var(--pink); color:#fff}
+.go{
+  width:100%; font:inherit; font-weight:800; font-size:clamp(24px,3vw,30px); letter-spacing:-.03em; cursor:pointer;
+  color:var(--ink); background:var(--lime); border:var(--border); border-radius:999px; padding:16px 20px;
+  box-shadow:var(--shadow); transition:transform .12s, box-shadow .12s; display:flex; align-items:center; justify-content:center; gap:12px;
+}
+.go:hover{transform:translate(-2px,-2px) rotate(-.6deg); box-shadow:9px 9px 0 var(--ink)}
+.go:active{transform:translate(4px,4px); box-shadow:2px 2px 0 var(--ink)}
+.go[disabled]{cursor:progress; background:#e6e2d6}
+.go .spark{display:inline-block; transition:transform .4s}
+.go:hover .spark{transform:rotate(180deg) scale(1.2)}
+.hint{font-family:var(--mono); font-size:11.5px; color:var(--muted); text-align:center; margin:12px 0 0}
+.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+
+/* ---------- fitting room (loading) ---------- */
+#room{display:none; margin:10px 0 40px}
+#room.on{display:block}
+.room{background:var(--ink); color:#fff; border-radius:var(--radius); border:var(--border); padding:28px; position:relative; overflow:hidden}
+.room h2{font-size:clamp(34px,5vw,58px); letter-spacing:-.045em; margin:0 0 4px; line-height:.95}
+.room h2 em{font-family:var(--serif); font-weight:400; color:var(--lime)}
+.room .sub{font-family:var(--mono); font-size:12.5px; color:#bdb8ab; margin:0 0 20px}
+.spinstar{position:absolute; right:26px; top:22px; font-size:64px; color:var(--pink); animation:spin 3.5s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.feed{list-style:none; margin:0; padding:0; display:grid; gap:8px; font-size:18px; font-weight:600}
+.feed li{display:flex; gap:10px; align-items:center; animation:pop .35s cubic-bezier(.2,.9,.3,1.4) both}
+.feed li .tick{font-family:var(--mono); font-size:12px; color:var(--ink); background:var(--lime); border-radius:6px; padding:2px 6px}
+.feed li.quip{color:#bdb8ab; font-weight:400; font-family:var(--serif); font-style:italic; font-size:19px}
+.rack{display:flex; gap:12px; flex-wrap:wrap; margin-top:20px; min-height:10px}
+.rack figure{margin:0; width:92px; background:#fff; border-radius:14px; padding:6px; animation:drop .5s cubic-bezier(.2,.9,.3,1.4) both}
+.rack img{width:100%; aspect-ratio:1; object-fit:contain; display:block}
+@keyframes pop{from{opacity:0; transform:translateY(8px) scale(.96)}}
+@keyframes drop{from{opacity:0; transform:translateY(-30px) rotate(-12deg)}}
+
+[hidden]{display:none !important}
+/* ---------- tabs ---------- */
+.tabs{display:flex; gap:6px; background:#fff; border:var(--border); border-radius:999px; padding:4px}
+.tabs a{font-weight:800; font-size:15px; text-decoration:none; padding:7px 14px; border-radius:999px; white-space:nowrap}
+.tabs a[aria-current=page]{background:var(--ink); color:var(--lime)}
+.tabs a:not([aria-current=page]):hover{background:var(--paper)}
+.tabs .n{font-family:var(--mono); font-size:11px; font-weight:600; margin-left:4px; opacity:.75}
+@media (max-width:640px){.logo .sticker{display:none} .tabs a{padding:7px 10px; font-size:14px}}
+
+/* ---------- which closet ---------- */
+.source{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:-4px 0 18px; padding:10px 12px; background:var(--paper); border:2px dashed var(--ink); border-radius:16px; font-size:14.5px}
+.source .lbl{font-family:var(--mono); font-size:11.5px; font-weight:600; text-transform:uppercase; letter-spacing:.06em}
+.source .seg button{width:auto; height:34px; padding:0 14px; font-size:14px}
+.source a{font-weight:700}
+
+/* ---------- my closet view ---------- */
+.warn{background:var(--pink); color:#fff; border:var(--border); border-radius:18px; padding:14px 18px; margin:0 0 20px; font-size:16px; line-height:1.4}
+.warn code{font-family:var(--mono); font-size:13px; background:rgba(0,0,0,.25); padding:2px 6px; border-radius:6px}
+.up-status{display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:-12px 0 22px; padding:12px 16px; border:var(--border); border-radius:16px; background:#fff; font-weight:700; font-size:16px}
+.up-status .bar{flex:1 1 160px; height:10px; border:2px solid var(--ink); border-radius:999px; overflow:hidden; background:var(--paper)}
+.up-status .bar i{display:block; height:100%; background:var(--lime); transition:width .3s}
+.up-status.done{background:var(--lime)}
+.up-status.some-failed{background:var(--blush)}
+.card .badges{position:absolute; top:14px; left:14px; right:52px; display:flex; flex-wrap:wrap; gap:4px; pointer-events:none}
+.card .badges .flag, .card .badges .new{position:static}
+.card .open{all:unset; display:flex; flex-direction:column; gap:8px; cursor:pointer; border-radius:12px}
+.card .open:focus-visible{outline:3px solid var(--pink); outline-offset:3px}
+.card .del{
+  position:absolute; top:10px; right:10px; width:34px; height:34px; border-radius:50%; border:2px solid var(--ink); background:#fff;
+  font:700 16px/1 var(--sans, inherit); color:var(--ink); cursor:pointer; display:grid; place-items:center; opacity:.0; transition:opacity .15s, background .15s, transform .15s;
+}
+.card:hover .del, .card:focus-within .del{opacity:1}
+@media (hover:none){.card .del{opacity:1}}
+.card .del:hover{background:var(--pink); color:#fff; transform:rotate(90deg)}
+.card .del:focus-visible{opacity:1; outline:3px solid var(--pink); outline-offset:2px}
+.toast{
+  position:fixed; left:50%; bottom:24px; transform:translateX(-50%); z-index:50; display:flex; align-items:center; gap:14px;
+  background:var(--ink); color:#fff; border-radius:999px; padding:10px 10px 10px 20px; font-weight:600; font-size:15px; box-shadow:5px 5px 0 var(--lime);
+  max-width:calc(100vw - 32px); animation:pop .3s cubic-bezier(.2,.9,.3,1.4);
+}
+.toast span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.toast button{flex:none; font:inherit; font-weight:800; background:var(--lime); color:var(--ink); border:0; border-radius:999px; padding:7px 16px; cursor:pointer}
+.card .new{font-family:var(--mono); font-size:10.5px; font-weight:600; background:var(--lime); border:1.5px solid var(--ink); border-radius:999px; padding:3px 8px}
+.card.just-added{box-shadow:5px 5px 0 var(--lime), 5px 5px 0 2px var(--ink); animation:pop .5s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes pop{from{transform:scale(.85)} to{transform:scale(1)}}
+#closet-view{padding:34px 0 30px}
+.closet-head{display:flex; justify-content:space-between; align-items:flex-end; gap:18px; flex-wrap:wrap; margin-bottom:24px}
+.closet-head h1{font-size:clamp(54px,8vw,110px); letter-spacing:-.055em; line-height:.86; margin:0}
+.closet-head h1 em{font-family:var(--serif); font-weight:400}
+.closet-head p{margin:10px 0 0; font-size:18px; color:var(--muted); max-width:34em}
+.closet-top{display:grid; grid-template-columns:1.3fr 1fr; gap:22px; margin-bottom:30px}
+@media (max-width:900px){.closet-top{grid-template-columns:minmax(0,1fr)}}
+.drop{
+  background:#fff; border:3px dashed var(--ink); border-radius:var(--radius); padding:26px; text-align:center; cursor:pointer;
+  transition:background .15s, transform .15s; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; min-height:230px;
+}
+.drop:hover, .drop.over{background:var(--lime); transform:rotate(-.4deg)}
+.drop .big{font-size:clamp(28px,3.4vw,40px); font-weight:800; letter-spacing:-.04em; line-height:1}
+.drop .big em{font-family:var(--serif); font-weight:400}
+.drop .small{font-family:var(--mono); font-size:12px; color:var(--muted)}
+.tips{background:var(--lilac); border:var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:20px 22px}
+.tips h3{margin:0 0 10px; font-size:22px; letter-spacing:-.03em}
+.tips ol{margin:0 0 14px; padding-left:20px; display:grid; gap:6px; font-size:15px; line-height:1.4}
+.cover{display:flex; flex-wrap:wrap; gap:8px}
+.cover span{font-family:var(--mono); font-size:12px; font-weight:600; border:2px solid var(--ink); border-radius:999px; padding:4px 10px; background:#fff}
+.cover span.ok{background:var(--ink); color:var(--lime)}
+.filters{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px}
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:18px}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}}
+.card{
+  position:relative; background:#fff; border:var(--border); border-radius:20px; padding:10px; cursor:pointer; text-align:left; font:inherit; color:var(--ink);
+  transition:transform .2s cubic-bezier(.2,.9,.3,1.4), box-shadow .2s; display:flex; flex-direction:column; gap:8px;
+}
+.card:hover{transform:translateY(-3px) rotate(-.8deg); box-shadow:5px 5px 0 var(--ink)}
+.card img{width:100%; aspect-ratio:1; object-fit:contain; border-radius:12px; background:#fff}
+.card .nm{font-weight:700; font-size:14.5px; line-height:1.2}
+.card .meta{display:flex; gap:6px; flex-wrap:wrap}
+.card .meta span{font-family:var(--mono); font-size:10.5px; border:1.5px solid var(--ink); border-radius:999px; padding:2px 7px}
+.card .flag{font-family:var(--mono); font-size:10.5px; font-weight:600; background:var(--orange); color:#fff; border-radius:999px; padding:3px 8px}
+.card.pending{cursor:default}
+.card.pending img{opacity:.55; filter:grayscale(.3)}
+.card.pending .nm::after{content:""; display:inline-block; width:.9em; height:.9em; margin-left:6px; vertical-align:-2px; border:2.5px solid var(--ink); border-right-color:transparent; border-radius:50%; animation:spin .8s linear infinite}
+.card.failed{background:var(--blush); cursor:default}
+.card.failed .nm{font-size:13px; font-weight:600}
+.empty{border:var(--border); border-radius:var(--radius); padding:30px; text-align:center; background:#fff}
+.empty h3{font-size:32px; letter-spacing:-.04em; margin:0 0 8px}
+.empty p{margin:0; color:var(--muted); font-size:17px}
+
+dialog.edit{border:var(--border); border-radius:var(--radius); box-shadow:10px 10px 0 var(--ink); padding:0; width:min(560px, 94vw); background:#fff; color:var(--ink)}
+dialog.edit::backdrop{background:rgba(18,18,18,.45)}
+.edit form{display:grid; grid-template-columns:180px 1fr; gap:18px; padding:22px}
+@media (max-width:560px){.edit form{grid-template-columns:1fr}}
+.edit img{width:100%; aspect-ratio:1; object-fit:contain; border:2px solid var(--ink); border-radius:14px}
+.edit label{display:block; font-family:var(--mono); font-size:11.5px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; margin:0 0 5px}
+.edit input, .edit select{width:100%; font:inherit; font-size:16px; border:2px solid var(--ink); border-radius:12px; padding:9px 12px; background:var(--paper); margin-bottom:12px; color:var(--ink)}
+.edit .row2{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.edit .btns{grid-column:1/-1; display:flex; gap:10px; justify-content:space-between; flex-wrap:wrap}
+.btn.danger{background:var(--blush)}
+
+/* ---------- results ---------- */
+#results{padding-bottom:30px}
+.section-title{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; margin:20px 0 22px}
+.section-title h2{font-size:clamp(44px,7vw,92px); letter-spacing:-.055em; line-height:.86; margin:0}
+.section-title h2 em{font-family:var(--serif); font-weight:400}
+.actions{display:flex; gap:10px; flex-wrap:wrap}
+.btn{
+  font:inherit; font-weight:700; font-size:15px; cursor:pointer; color:var(--ink); background:#fff; text-decoration:none;
+  border:var(--border); border-radius:999px; padding:10px 16px; box-shadow:4px 4px 0 var(--ink); transition:transform .12s, box-shadow .12s;
+  display:inline-flex; align-items:center; gap:8px;
+}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px); box-shadow:1px 1px 0 var(--ink)}
+.btn.dark{background:var(--ink); color:var(--lime)}
+
+.vibe{display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin:-6px 0 22px}
+.vibe .sticker{font-size:13px}
+.vibe-text{font-family:var(--serif); font-style:italic; font-size:clamp(26px,3.4vw,40px); line-height:1.05}
+.wx{display:grid; grid-template-columns:auto 1fr; gap:26px; align-items:center; background:var(--sky); border:var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:22px 26px; margin-bottom:34px}
+@media (max-width:700px){.wx{grid-template-columns:1fr; gap:12px}}
+.wx .big{display:flex; align-items:center; gap:14px}
+.wx .emoji{font-size:64px; line-height:1}
+.wx .temp{font-size:clamp(64px,9vw,104px); font-weight:800; letter-spacing:-.06em; line-height:.85}
+.wx .feels{font-family:var(--mono); font-size:12.5px; margin-top:6px}
+.units{display:inline-flex; margin-top:10px; border:2px solid var(--ink); border-radius:999px; overflow:hidden; background:#fff}
+.units button{font:inherit; font-family:var(--mono); font-size:12px; font-weight:600; border:0; background:transparent; padding:4px 10px; cursor:pointer; color:var(--ink)}
+.units button+button{border-left:2px solid var(--ink)}
+.units button[aria-pressed=true]{background:var(--ink); color:var(--lime)}
+.wx blockquote{margin:0 0 12px; font-family:var(--serif); font-size:clamp(20px,2.2vw,26px); line-height:1.25}
+.wx .meta{display:flex; flex-wrap:wrap; gap:8px}
+.wx .meta span{font-family:var(--mono); font-size:12px; font-weight:600; background:#fff; border:2px solid var(--ink); border-radius:999px; padding:4px 10px}
+
+.look{border:var(--border); border-radius:28px; box-shadow:10px 10px 0 var(--ink); margin-bottom:44px; overflow:hidden; animation:pop .5s cubic-bezier(.2,.9,.3,1.2) both; background:#fff}
+.look-head{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:18px 24px; border-bottom:var(--border); flex-wrap:wrap}
+.look-head h3{margin:0; font-size:clamp(30px,4.2vw,50px); letter-spacing:-.045em; line-height:.95}
+.look-head h3 em{font-family:var(--serif); font-weight:400}
+.look-num{font-family:var(--mono); font-size:13px; font-weight:600; background:var(--ink); color:#fff; border-radius:999px; padding:6px 12px; white-space:nowrap}
+.look-body{display:grid; grid-template-columns:1.5fr 1fr}
+@media (max-width:860px){.look-body{grid-template-columns:1fr}}
+.board{padding:26px; display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:16px; align-content:start; border-right:var(--border)}
+@media (max-width:860px){.board{border-right:0; border-bottom:var(--border); grid-template-columns:repeat(auto-fill,minmax(118px,1fr)); padding:18px}}
+.piece{margin:0; background:#fff; border:2px solid var(--ink); border-radius:18px; padding:10px 10px 8px; transition:transform .25s cubic-bezier(.2,.9,.3,1.4), box-shadow .2s}
+.piece:hover{transform:rotate(0) scale(1.07) !important; box-shadow:5px 5px 0 var(--ink); z-index:2; position:relative}
+.piece img{width:100%; aspect-ratio:1; object-fit:contain; display:block}
+.piece figcaption{font-family:var(--mono); font-size:11px; line-height:1.3; margin-top:6px; color:var(--ink)}
+.notes{padding:24px; display:flex; flex-direction:column; gap:18px}
+.note h4{margin:0 0 6px; font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; display:inline-block; background:var(--ink); color:#fff; padding:3px 9px; border-radius:6px}
+.note p{margin:0; font-size:17px; line-height:1.5; font-weight:450}
+.note.tip p{font-family:var(--serif); font-size:21px; line-height:1.3; font-weight:400}
+.notes .actions{margin-top:auto}
+
+.err{background:var(--blush); border:var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:24px; margin:10px 0 40px}
+.err h2{margin:0 0 8px; font-size:40px; letter-spacing:-.04em}
+.err pre{white-space:pre-wrap; font-family:var(--mono); font-size:13px; margin:0 0 16px}
+
+footer{border-top:var(--border); margin-top:30px; padding:18px 0 30px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-family:var(--mono); font-size:12px; color:var(--muted)}
+
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+@media (prefers-reduced-motion:reduce){
+  *, *::before, *::after{animation:none !important; transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <div class="logo">fitcast<span class="dot">.</span> <span class="sticker">🌍 global edition</span></div>
+    <div class="top-right">
+      <span class="sticker lilac" id="count-sticker">✦ your closet</span>
+      <nav class="tabs" aria-label="Sections"><a href="#style">style me</a><a href="#closet">my closet<span class="n" id="mine-count"></span></a></nav>
+    </div>
+  </header>
+</div>
+
+
+<main class="wrap">
+  <section class="stage">
+    <div class="hero">
+      <h1>what are we <span class="serif">wearing</span><br><span class="hl" id="when-word">tonight?</span></h1>
+      <p class="lede">Tell us the plan. We check the <b>actual forecast</b>, raid <b>your actual closet</b>, and send back full fits — shoes, bag, jewelry, the whole moment. No new purchases required.</p>
+      <div class="hero-stickers">
+        <span class="sticker">☁️ weather-aware</span>
+        <span class="sticker pink">💅 zero fast fashion</span>
+        <span class="sticker lilac">✈️ any city on earth</span>
+      </div>
+      <div class="polaroids" id="polaroids"></div>
+    </div>
+
+    <form class="brief" id="brief" novalidate>
+      <span class="sticker pink tab">the brief ✦</span>
+      <div class="source" id="source"></div>
+
+      <div class="field">
+        <label class="label" for="occasion"><span class="num">01</span><span class="txt">the occasion</span></label>
+        <input type="text" id="occasion" placeholder="first date at a wine bar…" autocomplete="off" maxlength="300">
+        <div class="chips" id="occasion-chips"></div>
+      </div>
+
+      <div class="field">
+        <label class="label" for="location"><span class="num">02</span><span class="txt">where</span><span class="opt">any city on earth</span></label>
+        <input type="text" id="location" value="New York, NY" placeholder="Paris, Tokyo, Mexico City…" autocomplete="off" maxlength="100">
+        <div class="chips" id="location-chips"></div>
+      </div>
+
+      <div class="field">
+        <div class="label"><span class="num">03</span><span class="txt">when</span><span class="opt">skip the time and we’ll guess it</span></div>
+        <div class="chips" id="day-chips" role="group" aria-label="Day"></div>
+        <div class="chips" id="time-chips" role="group" aria-label="Time of day"></div>
+        <div class="row" style="margin-top:2px">
+          <div class="inline-input"><span>or a date</span><input type="date" id="date-pick" aria-label="Pick a date"></div>
+          <div class="inline-input"><span>or a time</span><input type="text" id="time-custom" placeholder="7pm, 9am–6pm…" aria-label="Custom time"></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="label" for="notes"><span class="num">04</span><span class="txt">anything else?</span><span class="opt">we read the vibe from the occasion</span></label>
+        <textarea id="notes" rows="2" maxlength="500" placeholder="no heels, want to wear my leather pants, it’s a rooftop…"></textarea>
+        <div class="chips" id="vibe-chips"></div>
+      </div>
+
+      <div class="field">
+        <div class="label"><span class="num">05</span><span class="txt">how many looks</span></div>
+        <div class="seg" id="count" role="group" aria-label="Number of looks"></div>
+      </div>
+
+      <button class="go" id="go" type="submit"><span id="go-text">style me</span> <span class="spark">✦</span></button>
+      <p class="hint">takes about a minute · tap any chip again to unselect</p>
+    </form>
+  </section>
+
+  <section id="room" aria-live="polite">
+    <div class="room">
+      <div class="spinstar" aria-hidden="true">✦</div>
+      <h2>in the <em>fitting room</em></h2>
+      <p class="sub"><span id="elapsed">0s</span> · good fits take a sec</p>
+      <ul class="feed" id="feed"></ul>
+      <div class="rack" id="rack"></div>
+    </div>
+  </section>
+
+  <section id="results"></section>
+  <section id="closet-view" hidden>
+    <div class="closet-head">
+      <div>
+        <h1>your <em>closet</em></h1>
+        <p id="closet-sub">Snap your clothes and the stylist will dress you from them. Until you add something, it styles from the demo closet.</p>
+      </div>
+      <a class="btn dark" href="#style">style me ✦</a>
+    </div>
+
+    <div class="warn" id="server-warn" hidden></div>
+    <div class="closet-top">
+      <label class="drop" id="drop" for="file">
+        <span class="big">drop your <em>photos</em> here</span>
+        <span class="btn dark" aria-hidden="true">＋ add photos</span>
+        <span class="small">pick as many as you like · JPG, PNG, HEIC · one piece per photo</span>
+        <input type="file" id="file" accept="image/*,.heic,.heif" multiple hidden>
+      </label>
+      <div class="tips">
+        <h3>how to shoot 📸</h3>
+        <ol>
+          <li>One piece per photo, laid flat or on a hanger.</li>
+          <li>Daylight, and a plain-ish background if you can. We cut the background out for you.</li>
+          <li>Start with 30–40 pieces you actually wear. Add the rest whenever.</li>
+        </ol>
+        <div class="cover" id="coverage" aria-label="What your closet covers"></div>
+      </div>
+    </div>
+
+    <div class="up-status" id="up-status" role="status" aria-live="polite" hidden></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <dialog class="edit" id="edit">
+    <form method="dialog" id="edit-form">
+      <img id="edit-img" alt="">
+      <div>
+        <label for="edit-name">name</label><input id="edit-name" maxlength="80">
+        <label for="edit-cat">category</label><select id="edit-cat"></select>
+        <label for="edit-colors">colours</label><input id="edit-colors" placeholder="black, cream">
+        <div class="row2">
+          <div><label for="edit-form-l">dressiness 1–5</label><input id="edit-form-l" type="number" min="1" max="5"></div>
+          <div><label for="edit-warm">warmth 1–5</label><input id="edit-warm" type="number" min="1" max="5"></div>
+        </div>
+      </div>
+      <div class="btns">
+        <button class="btn danger" type="button" id="edit-delete">delete piece</button>
+        <span style="display:flex; gap:10px">
+          <button class="btn" type="button" id="edit-cancel">cancel</button>
+          <button class="btn dark" type="submit" id="edit-save">save</button>
+        </span>
+      </div>
+    </form>
+  </dialog>
+</main>
+
+<div class="wrap">
+  <footer>
+    <span>fitcast. — your closet × the forecast ✦</span>
+    <span>weather by open-meteo · styling by claude</span>
+  </footer>
+</div>
+
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const img = p => "/" + p.split("/").map(encodeURIComponent).join("/");
+
+/* ---------- state ---------- */
+// day defaults to today; time defaults to "" = let the occasion decide
+const state = { day: "today", dayLabel: "today", time: "", timeKey: null, n: 3, closet: "auto" };
+
+/* ---------- presets ---------- */
+const OCCASIONS = ["first date 💘", "office era 💼", "bottomless brunch 🥂", "gallery opening 🖼️",
+  "rooftop party 🌆", "wedding guest 💍", "airport fit ✈️", "pilates then errands 🧘", "concert 🎤", "job interview 🤝"];
+const LOCATIONS = [["🗽 New York", "New York, NY"], ["💂 London", "London, UK"], ["🥐 Paris", "Paris, France"], ["🍣 Tokyo", "Tokyo, Japan"],
+  ["🫰 Seoul", "Seoul, South Korea"], ["🌮 Mexico City", "Mexico City, Mexico"], ["🌴 Miami", "Miami, FL"], ["🏝️ Bali", "Denpasar, Indonesia"],
+  ["🏙️ Dubai", "Dubai, UAE"], ["🦘 Sydney", "Sydney, Australia"]];
+const TIMES = [
+  ["morning", "☀️ morning", "morning (8am–12pm)"],
+  ["afternoon", "🌤 afternoon", "afternoon (12pm–5pm)"],
+  ["golden", "🌇 golden hour", "early evening (5pm–8pm)"],
+  ["evening", "🌙 night out", "evening (6pm–11pm)"],
+  ["allday", "⏳ all day", "all day (8am–10pm)"],
+];
+// practical asks only: the vibe itself is read from the occasion
+const EXTRAS = ["lots of walking 🚶‍♀️", "no heels pls 👟", "need pockets", "all black everything 🖤",
+  "give me a pop of colour 🌈", "comfy > cute today", "it's cold inside the venue 🥶"];
+const plain = s => s.replace(/\s*\p{Extended_Pictographic}.*$/u, "").trim();
+
+function chip(label, pressed = false, small = false) {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "chip" + (small ? " small" : ""); b.textContent = label;
+  b.setAttribute("aria-pressed", pressed);
+  return b;
+}
+const isOn = b => b.getAttribute("aria-pressed") === "true";
+// single-choice group: press one, or press it again to clear the group
+function single(group, btn) {
+  group.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === btn));
+}
+
+// 01 occasion: a preset fills the box; press it again to clear
+OCCASIONS.forEach(o => {
+  const b = chip(o, false, true);
+  b.dataset.value = plain(o);
+  b.onclick = () => {
+    const box = $("#occasion");
+    if (isOn(b)) { box.value = ""; single($("#occasion-chips"), null); }
+    else { box.value = b.dataset.value; single($("#occasion-chips"), b); }
+    box.focus();
+  };
+  $("#occasion-chips").append(b);
+});
+$("#occasion").addEventListener("input", e => {
+  const v = e.target.value.trim().toLowerCase();
+  single($("#occasion-chips"), [...$("#occasion-chips").children].find(c => c.dataset.value === v) || null);
+});
+
+// 02 location: press again to clear (falls back to New York)
+LOCATIONS.forEach(([label, l]) => {
+  const b = chip(label, l === "New York, NY", true);
+  b.dataset.value = l;
+  b.onclick = () => {
+    if (isOn(b)) { $("#location").value = ""; single($("#location-chips"), null); }
+    else { $("#location").value = l; single($("#location-chips"), b); }
+  };
+  $("#location-chips").append(b);
+});
+$("#location").addEventListener("input", e => {
+  const v = e.target.value.trim().toLowerCase();
+  single($("#location-chips"), [...$("#location-chips").children].find(c => c.dataset.value.toLowerCase() === v) || null);
+});
+
+// 03 when: today, tomorrow, then the next five days; press again to go back to today
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const today = new Date();
+$("#date-pick").min = iso(today);
+const maxDay = new Date(today); maxDay.setDate(today.getDate() + 15); $("#date-pick").max = iso(maxDay);
+for (let i = 0; i < 7; i++) {
+  const d = new Date(today); d.setDate(today.getDate() + i);
+  const label = i === 0 ? "today" : i === 1 ? "tomorrow" : d.toLocaleDateString("en-US", { weekday: "short" }).toLowerCase();
+  const b = chip(label, i === 0);
+  b.onclick = () => {
+    $("#date-pick").value = "";
+    if (isOn(b)) { state.day = "today"; state.dayLabel = "today"; single($("#day-chips"), null); }
+    else { state.day = i === 0 ? "today" : iso(d); state.dayLabel = label; single($("#day-chips"), b); }
+    updateWhen();
+  };
+  $("#day-chips").append(b);
+}
+$("#date-pick").addEventListener("change", e => {
+  if (!e.target.value) { state.day = "today"; state.dayLabel = "today"; updateWhen(); return; }
+  state.day = e.target.value;
+  const d = new Date(e.target.value + "T12:00");
+  state.dayLabel = d.toLocaleDateString("en-US", { month: "short", day: "numeric" }).toLowerCase();
+  single($("#day-chips"), null); updateWhen();
+});
+// time is optional: nothing pressed = the stylist uses the usual hours for the occasion
+TIMES.forEach(([key, label, value]) => {
+  const b = chip(label, false);
+  b.onclick = () => {
+    $("#time-custom").value = "";
+    if (isOn(b)) { state.time = ""; state.timeKey = null; single($("#time-chips"), null); }
+    else { state.time = value; state.timeKey = key; single($("#time-chips"), b); }
+    updateWhen();
+  };
+  $("#time-chips").append(b);
+});
+$("#time-custom").addEventListener("input", e => {
+  const v = e.target.value.trim();
+  state.time = v; state.timeKey = v ? (/(p\.?m|night|eve)/i.test(v) ? "evening" : "custom") : null;
+  single($("#time-chips"), null);
+  updateWhen();
+});
+
+function updateWhen() {
+  const night = ["evening", "golden"].includes(state.timeKey);
+  let word;
+  if (state.day === "today") word = night ? "tonight?" : state.timeKey === "morning" ? "this morning?" : "today?";
+  else if (state.dayLabel === "tomorrow") word = night ? "tomorrow night?" : "tomorrow?";
+  else word = (night ? state.dayLabel + " night?" : state.dayLabel + "?");
+  const el = $("#when-word");
+  if (el.textContent !== word) { el.style.transform = "rotate(-4deg) scale(1.08)"; el.textContent = word; setTimeout(() => el.style.transform = "", 220); }
+}
+
+// 04 anything else: each chip adds its phrase to the notes; press again to take it out
+function syncExtras() {
+  const t = $("#notes").value.toLowerCase();
+  $("#vibe-chips").querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", t.includes(c.dataset.value.toLowerCase())));
+}
+EXTRAS.forEach(v => {
+  const b = chip(v, false, true);
+  b.dataset.value = plain(v);
+  b.onclick = () => {
+    const t = $("#notes"); const phrase = b.dataset.value;
+    const parts = t.value.split(",").map(s => s.trim()).filter(Boolean);
+    const at = parts.findIndex(p => p.toLowerCase() === phrase.toLowerCase());
+    if (at >= 0) parts.splice(at, 1); else parts.push(phrase);
+    t.value = parts.join(", ");
+    syncExtras();
+  };
+  $("#vibe-chips").append(b);
+});
+$("#notes").addEventListener("input", syncExtras);
+
+// 05 count: always one selected (you need at least one look)
+[1, 2, 3, 4].forEach(n => {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = n; b.setAttribute("aria-pressed", n === state.n); b.setAttribute("aria-label", `${n} look${n > 1 ? "s" : ""}`);
+  b.onclick = () => { state.n = n; $("#count").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); };
+  $("#count").append(b);
+});
+
+/* ---------- which closet + polaroids ---------- */
+const CAT_LABEL = { tops: "tops", pants: "pants", skirts: "skirts", dresses_jumpsuits: "dresses", shorts: "shorts",
+  coats_jackets: "outerwear", activewear: "active", loungewear: "lounge", shoes: "shoes", hats: "hats", bags: "bags", accessories: "accessories" };
+const closetState = { mine: [], coverage: {}, categories: [], filter: "all" };
+
+function renderSource(mineCount) {
+  const el = $("#source");
+  if (!mineCount) {
+    state.closet = "auto";
+    el.innerHTML = `<span class="lbl">styling from</span> the demo closet · <a href="#closet">add your own clothes →</a>`;
+    return;
+  }
+  if (!["mine", "demo"].includes(state.closet)) state.closet = "mine";
+  el.innerHTML = `<span class="lbl">styling from</span>
+    <div class="seg" role="group" aria-label="Which closet">
+      <button type="button" data-src="mine" aria-pressed="${state.closet === "mine"}">👗 my closet (${mineCount})</button>
+      <button type="button" data-src="demo" aria-pressed="${state.closet === "demo"}">✨ demo closet</button></div>`;
+  el.querySelectorAll("[data-src]").forEach(b => b.onclick = () => {
+    state.closet = b.dataset.src;
+    el.querySelectorAll("[data-src]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    refreshClosetInfo();
+  });
+}
+
+function refreshClosetInfo() {
+  // the polaroids and count show the closet the next styling run will use
+  fetch(`/api/closet?source=${state.closet === "demo" ? "demo" : "auto"}`).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d) return;
+    renderSource(d.mine_count);
+    $("#mine-count").textContent = d.mine_count || "";
+    $("#count-sticker").textContent = `✦ ${d.pieces.length} ${d.source === "mine" ? "of yours" : "pieces"}`;
+    const pick = [...d.pieces].sort(() => Math.random() - .5);
+    let pol = pick.filter(i => ["tops", "dresses_jumpsuits", "shoes", "bags"].includes(i.category)).slice(0, 4);
+    if (pol.length < 4) pol = pick.slice(0, 4);
+    const spots = [[0, 20, -8], [120, 0, 5], [240, 30, -3], [360, 6, 7]];
+    $("#polaroids").innerHTML = pol.map((it, i) =>
+      `<div class="polaroid" style="left:${spots[i][0]}px; top:${spots[i][1]}px; transform:rotate(${spots[i][2]}deg)">
+         <img src="${img(it.image)}" alt="${esc(it.name)}"><span>${esc(it.name)}</span></div>`).join("");
+  }).catch(() => {});
+}
+
+/* ---------- views ---------- */
+function showView() {
+  const closet = location.hash === "#closet";
+  $("#closet-view").hidden = !closet;
+  [".stage", "#room", "#results"].forEach(s => $(s).hidden = closet);
+  document.querySelectorAll(".tabs a").forEach(a => a.getAttribute("href") === (closet ? "#closet" : "#style")
+    ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  if (closet) loadMine();
+  window.scrollTo({ top: 0 });
+}
+window.addEventListener("hashchange", showView);
+
+/* ---------- my closet ---------- */
+async function loadMine() {
+  const d = await fetch("/api/my-closet").then(r => r.ok ? r.json() : null).catch(() => null);
+  closetState.serverOk = !!(d && Array.isArray(d.pieces));
+  serverWarning(!closetState.serverOk);
+  if (!closetState.serverOk) return;
+  closetState.mine = d.pieces.filter(p => !deleting.has(p.id)); closetState.coverage = d.coverage; closetState.categories = d.categories;
+  renderCloset();
+}
+
+function renderCloset() {
+  const { mine, coverage } = closetState;
+  $("#mine-count").textContent = mine.length || "";
+  $("#closet-sub").textContent = mine.length
+    ? `${mine.length} piece${mine.length === 1 ? "" : "s"} so far. The stylist uses your closet now (you can still switch to the demo one).`
+    : "Snap your clothes and the stylist will dress you from them. Until you add something, it styles from the demo closet.";
+  $("#coverage").innerHTML = Object.entries(coverage).map(([k, ok]) => `<span class="${ok ? "ok" : ""}">${ok ? "✓" : "○"} ${k}</span>`).join("");
+  const present = closetState.categories.filter(c => mine.some(p => p.category === c));
+  if (closetState.filter !== "all" && !present.includes(closetState.filter)) closetState.filter = "all";
+  $("#filters").innerHTML = "";
+  if (mine.length) ["all", ...present].forEach(c => {
+    const n = c === "all" ? mine.length : mine.filter(p => p.category === c).length;
+    const b = chip(`${c === "all" ? "everything" : CAT_LABEL[c]} · ${n}`, closetState.filter === c, true);
+    b.onclick = () => { closetState.filter = closetState.filter === c ? "all" : c; renderCloset(); };
+    $("#filters").append(b);
+  });
+  const shown = mine.filter(p => closetState.filter === "all" || p.category === closetState.filter);
+  if (mine.length && !shown.length && !document.querySelector("#grid .card.pending")) closetState.filter = "all";
+  const pending = [...document.querySelectorAll("#grid .card.pending, #grid .card.failed")];
+  $("#grid").innerHTML = "";
+  pending.forEach(p => $("#grid").append(p));
+  if (!mine.length && !pending.length) {
+    $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>nothing here yet 👀</h3>
+      <p>Add a few photos above. Until then, the stylist dresses you from the demo closet.</p></div>`;
+  }
+  shown.forEach(p => {
+    const c = document.createElement("div");
+    c.className = "card" + (batch.fresh.has(p.id) ? " just-added" : "");
+    c.innerHTML = `<button type="button" class="open" aria-label="Edit ${esc(p.name)}">
+        <img src="${img(p.image)}" alt="" loading="lazy"><span class="nm">${esc(p.name)}</span>
+        <span class="meta"><span>${esc(CAT_LABEL[p.category] || p.category)}</span>${(p.colors || []).slice(0, 2).map(x => `<span>${esc(x)}</span>`).join("")}</span></button>
+      <span class="badges">${batch.fresh.has(p.id) ? `<span class="new">just added ✓</span>` : ""}${p.piece_count > 1 ? `<span class="flag">⚠ ${p.piece_count} pieces?</span>` : ""}</span>
+      <button type="button" class="del" aria-label="Delete ${esc(p.name)}" title="Delete">✕</button>`;
+    c.querySelector(".open").onclick = () => openEdit(p);
+    c.querySelector(".del").onclick = () => removePiece(p);
+    $("#grid").append(c);
+  });
+}
+
+// uploads: any number of photos, three at a time
+const queue = []; let active = 0;
+function serverWarning(show) {
+  const w = $("#server-warn");
+  w.hidden = !show;
+  if (show) w.innerHTML = `<b>Uploads can't work yet: the server running this page is an older version.</b><br>
+    In the terminal where it runs, press <code>Ctrl-C</code>, then start it again with <code>.venv/bin/python stylist/server.py</code> and reload this page.`;
+}
+
+// progress for the current batch of uploads
+const batch = { total: 0, added: 0, failed: 0, fresh: new Set() };
+function showStatus() {
+  const el = $("#up-status"), { total, added, failed } = batch, done = added + failed;
+  if (!total) { el.hidden = true; return; }
+  el.hidden = false;
+  el.className = "up-status" + (done === total ? (failed ? " some-failed" : " done") : "");
+  if (done < total) {
+    el.innerHTML = `<span>uploading & tagging… ${done} of ${total} done</span>
+      <span class="bar"><i style="width:${Math.round(100 * done / total)}%"></i></span><span>${added} added${failed ? ` · ${failed} failed` : ""}</span>`;
+  } else {
+    el.innerHTML = failed
+      ? `<span>${added} added · ${failed} couldn't be added. The pink cards below say why.</span>`
+      : `<span>✓ ${added} piece${added === 1 ? "" : "s"} added to your closet</span>`;
+  }
+}
+
+function addFiles(files) {
+  const list = [...files].filter(f => f.type.startsWith("image/") || /\.(heic|heif)$/i.test(f.name));
+  if (!list.length) { alert("Those don't look like photos. Pick JPG, PNG, WEBP or HEIC files."); return; }
+  if (closetState.serverOk === false) { serverWarning(true); $("#server-warn").scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+  if (!queue.length && !active) { batch.total = 0; batch.added = 0; batch.failed = 0; batch.fresh.clear(); }
+  batch.total += list.length; showStatus();
+  if (!closetState.mine.length) $("#grid").innerHTML = "";
+  list.forEach(f => {
+    const tile = document.createElement("div");
+    tile.className = "card pending";
+    const preview = /\.(heic|heif)$/i.test(f.name) ? "" : URL.createObjectURL(f);
+    tile.innerHTML = `${preview ? `<img src="${preview}" alt="" onerror="this.outerHTML='<div style=&quot;aspect-ratio:1; display:grid; place-items:center; font-size:40px&quot;>📸</div>'">` : `<div style="aspect-ratio:1; display:grid; place-items:center; font-size:40px">📸</div>`}
+      <span class="nm">tagging</span><span class="meta"><span>${esc(f.name.slice(0, 22))}</span></span>`;
+    $("#grid").prepend(tile);
+    queue.push({ f, tile, preview });
+  });
+  pump();
+}
+function pump() {
+  while (active < 3 && queue.length) {
+    const job = queue.shift(); active++;
+    fetch("/api/my-closet/upload", { method: "POST", headers: { "Content-Type": job.f.type || "application/octet-stream" }, body: job.f })
+      .then(async r => {
+        if (r.status === 404) { serverWarning(true); throw new Error("Not uploaded: the server needs a restart (see the pink note at the top)."); }
+        const d = await r.json().catch(() => ({ error: `The server said ${r.status}.` })); if (!r.ok) throw new Error(d.error); return d; })
+      .then(piece => { batch.added++; batch.fresh.add(piece.id); job.tile.remove(); closetState.mine.unshift(piece); return loadMine(); })
+      .catch(err => {
+        batch.failed++;
+        job.tile.className = "card failed";
+        job.tile.querySelector(".nm").textContent = err.message || "couldn't add this one";
+        const x = document.createElement("span"); x.className = "meta"; x.innerHTML = `<span>tap to dismiss</span>`;
+        job.tile.append(x); job.tile.style.cursor = "pointer"; job.tile.onclick = () => job.tile.remove();
+      })
+      .finally(() => { active--; showStatus(); if (job.preview) setTimeout(() => URL.revokeObjectURL(job.preview), 5000); if (!active && !queue.length) refreshClosetInfo(); pump(); });
+  }
+}
+$("#file").addEventListener("change", e => { addFiles(e.target.files); e.target.value = ""; });
+const drop = $("#drop");
+["dragenter", "dragover"].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", e => addFiles(e.dataTransfer.files));
+
+// edit dialog
+let editing = null;
+function openEdit(p) {
+  editing = p;
+  $("#edit-img").src = img(p.image);
+  $("#edit-name").value = p.name;
+  $("#edit-cat").innerHTML = closetState.categories.map(c => `<option value="${c}" ${c === p.category ? "selected" : ""}>${CAT_LABEL[c]}</option>`).join("");
+  $("#edit-colors").value = (p.colors || []).join(", ");
+  $("#edit-form-l").value = p.formality; $("#edit-warm").value = p.warmth;
+  $("#edit").showModal();
+}
+$("#edit-cancel").onclick = () => $("#edit").close();
+$("#edit-form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const body = { name: $("#edit-name").value, category: $("#edit-cat").value, colors: $("#edit-colors").value,
+                 formality: $("#edit-form-l").value, warmth: $("#edit-warm").value };
+  const r = await fetch(`/api/my-closet/${editing.id}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  if (!r.ok) { alert((await r.json().catch(() => ({}))).error || "Couldn't save."); return; }
+  $("#edit").close(); loadMine();
+});
+$("#edit-delete").onclick = () => { $("#edit").close(); removePiece(editing); };
+
+// Deleting hides the piece at once and offers an undo; the photo is deleted
+// on the server only when the undo runs out (or the page is closed).
+const deleting = new Map();   // id -> timer
+function removePiece(p) {
+  closetState.mine = closetState.mine.filter(x => x.id !== p.id);
+  renderCloset();
+  const commit = () => {
+    deleting.delete(p.id);
+    return fetch(`/api/my-closet/${p.id}`, { method: "DELETE", keepalive: true })
+      .then(r => { if (!r.ok && r.status !== 404) throw new Error(); })
+      .catch(() => { toast(`Couldn't delete “${p.name}”. It's back in your closet.`); })
+      .finally(() => { loadMine(); refreshClosetInfo(); });
+  };
+  deleting.set(p.id, setTimeout(commit, 6000));
+  toast(`Deleted “${p.name}”`, "undo", () => {
+    clearTimeout(deleting.get(p.id)); deleting.delete(p.id);
+    loadMine().then(refreshClosetInfo);
+  });
+}
+window.addEventListener("pagehide", () => {
+  for (const [id, t] of deleting) { clearTimeout(t); fetch(`/api/my-closet/${id}`, { method: "DELETE", keepalive: true }); }
+});
+
+let toastTimer;
+function toast(msg, action, onAction) {
+  document.querySelector(".toast")?.remove(); clearTimeout(toastTimer);
+  const t = document.createElement("div");
+  t.className = "toast"; t.setAttribute("role", "status");
+  t.innerHTML = `<span>${esc(msg)}</span>`;
+  if (action) {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = action;
+    b.onclick = () => { t.remove(); onAction(); };
+    t.append(b);
+  }
+  document.body.append(t);
+  toastTimer = setTimeout(() => t.remove(), 6000);
+}
+
+refreshClosetInfo();
+showView();
+
+
+/* ---------- styling run ---------- */
+const QUIPS = ["asking the mirror for its honest opinion…", "debating gold vs. silver hoops…", "vetoing socks with sandals…",
+  "checking the cobblestone situation…", "checking if it passes the vibe check…", "steaming out the wrinkles…",
+  "texting the group chat for a second opinion…", "making sure the shoes are walkable…"];
+let timer, quipTimer;
+
+function feed(html, cls = "") {
+  const li = document.createElement("li"); if (cls) li.className = cls; li.innerHTML = html;
+  $("#feed").append(li);
+  const lis = $("#feed").querySelectorAll("li.quip"); if (lis.length > 2) lis[0].remove();
+}
+const tick = t => `<span class="tick">${t}</span>`;
+
+$("#brief").addEventListener("submit", async e => {
+  e.preventDefault();
+  const occasion = $("#occasion").value.trim();
+  if (!occasion) { const f = $("#occasion"); f.classList.remove("shake"); void f.offsetWidth; f.classList.add("shake"); f.focus(); f.placeholder = "tell me the plan first 👀"; return; }
+
+  const body = { occasion, location: $("#location").value.trim() || "New York, NY", date: state.day,
+                 time: state.time, notes: $("#notes").value.trim(), outfits: state.n, closet: state.closet };
+  $("#go").disabled = true; $("#go-text").textContent = "styling…";
+  $("#results").innerHTML = ""; $("#feed").innerHTML = ""; $("#rack").innerHTML = "";
+  $("#room").classList.add("on"); $("#room").scrollIntoView({ behavior: "smooth", block: "start" });
+  const t0 = Date.now(); clearInterval(timer); clearInterval(quipTimer);
+  timer = setInterval(() => $("#elapsed").textContent = `${Math.round((Date.now() - t0) / 1000)}s`, 1000);
+  quipTimer = setInterval(() => feed(QUIPS[Math.random() * QUIPS.length | 0], "quip"), 6000);
+  const seen = new Set();
+
+  try {
+    const res = await fetch("/api/style", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    if (!res.ok || !res.body) { const j = await res.json().catch(() => ({})); throw new Error(j.error || `server said ${res.status}`); }
+    const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "", done = false;
+    while (!done) {
+      const r = await reader.read(); if (r.done) break;
+      buf += dec.decode(r.value, { stream: true });
+      let i;
+      while ((i = buf.indexOf("\n\n")) >= 0) {
+        const raw = buf.slice(0, i); buf = buf.slice(i + 2);
+        const ev = (raw.match(/^event: (.*)$/m) || [])[1]; const data = JSON.parse((raw.match(/^data: (.*)$/m) || [])[1] || "null");
+        if (ev === "step") onStep(data, seen);
+        else if (ev === "result") { renderResult(data, body); done = true; }
+        else if (ev === "error") { renderError(data.message); done = true; }
+      }
+    }
+    if (!done) renderError("The connection closed before the looks came back. Try again?");
+  } catch (err) {
+    renderError(err.message || String(err));
+  } finally {
+    clearInterval(timer); clearInterval(quipTimer);
+    $("#room").classList.remove("on");
+    $("#go").disabled = false; $("#go-text").textContent = "style me";
+  }
+});
+
+function onStep(s, seen) {
+  if (s.kind === "start") feed(`${tick("01")} pulling up your closet`);
+  if (s.kind === "weather") feed(`${tick("02")} checking the sky over ${esc(s.location.split(",")[0])} ☁️`);
+  if (s.kind === "look") {
+    const fresh = s.items.filter(it => !seen.has(it.id)); fresh.forEach(it => seen.add(it.id));
+    feed(`${tick("03")} trying on ${s.items.length} piece${s.items.length === 1 ? "" : "s"} 👀`);
+    fresh.forEach((it, k) => {
+      const f = document.createElement("figure"); f.style.animationDelay = `${k * 80}ms`;
+      f.innerHTML = `<img src="${img(it.image)}" alt="${esc(it.name)}" title="${esc(it.name)}">`; $("#rack").append(f);
+    });
+  }
+  if (s.kind === "final") feed(`${tick("04")} steaming the final looks ✨`);
+}
+
+
+/* ---------- results ---------- */
+function wxEmoji(w, night) {
+  const c = w.weather_code;
+  if (c >= 95) return "⛈️"; if (c >= 71 && c <= 86 && !(c >= 80 && c <= 82)) return "❄️";
+  if (c >= 51) return "🌧️"; if (c >= 45) return "🌫️"; if (c === 3) return "☁️"; if (c === 2) return night ? "☁️" : "⛅";
+  return night ? "🌙" : "☀️";
+}
+const ampm = t => { const [h, m] = t.split(":").map(Number); return `${h % 12 || 12}:${String(m).padStart(2, "0")}${h < 12 ? "am" : "pm"}`; };
+let unit = "F", unitPicked = false;  // follows each place (°F in the US, °C elsewhere) until the person picks one
+const t = (w, k) => unit === "C" ? w[k + "_c"] : w[k];
+const feels = w => `feels like ${t(w, "feels_min")}–${t(w, "feels_max")}°${unit}`;
+const wind = w => `💨 ${unit === "C" ? w.wind_max_kmh + " km/h" : w.wind_max + " mph"}`;
+const BOARD = ["var(--lime)", "var(--blush)", "var(--lilac)", "var(--sky)"];
+const TILT = [-3, 2, -1.5, 3, -2, 1.5, -2.5, 2.5, -1, 1];
+
+function renderResult(r, req) {
+  const w = r.weather;
+  const night = w ? w.start_hour >= 17 : false;
+  if (w && !unitPicked) unit = ["US", "LR", "LIB", "PW", "FM", "MH"].includes(w.country_code) ? "F" : "C";
+  const wx = w ? `
+    <div class="wx">
+      <div class="big"><div class="emoji" aria-hidden="true">${wxEmoji(w, night)}</div>
+        <div><div class="temp" data-u="temp_max">${t(w, "temp_max")}°</div><div class="feels" data-u="feels">${feels(w)}</div>
+          <div class="units" role="group" aria-label="Temperature units"><button type="button" data-unit="C" aria-pressed="${unit === "C"}">°C</button><button type="button" data-unit="F" aria-pressed="${unit === "F"}">°F</button></div></div></div>
+      <div><blockquote>“${esc(r.weather_summary)}”</blockquote>
+        <div class="meta"><span>📍 ${esc(w.city || req.location)}</span><span>${esc(w.conditions.join(", "))}</span>
+          <span>☔ ${w.precip_chance}%</span><span data-u="wind">${wind(w)}</span><span>🌇 sunset ${esc(ampm(w.sunset))}</span></div></div>
+    </div>` : `<div class="wx"><div></div><blockquote>“${esc(r.weather_summary)}”</blockquote></div>`;
+
+  const looks = r.outfits.map((o, i) => {
+    const [first, ...rest] = o.title.split(" ");
+    const pieces = o.items.map((it, k) => `
+      <figure class="piece" style="transform:rotate(${TILT[(k + i) % TILT.length]}deg)">
+        <img src="${img(it.image)}" alt="${esc(it.name)}" loading="lazy"><figcaption>${esc(it.name)}</figcaption></figure>`).join("");
+    const list = o.items.map(it => "• " + it.name).join("\n");
+    return `
+      <article class="look" style="animation-delay:${i * 120}ms">
+        <div class="look-head" style="background:${BOARD[i % BOARD.length]}">
+          <h3>${esc(first)} <em>${esc(rest.join(" "))}</em></h3>
+          <span class="look-num">LOOK ${String(i + 1).padStart(2, "0")} / ${String(r.outfits.length).padStart(2, "0")}</span>
+        </div>
+        <div class="look-body">
+          <div class="board">${pieces}</div>
+          <div class="notes">
+            <div class="note"><h4>why it works</h4><p>${esc(o.why)}</p></div>
+            <div class="note tip"><h4>pro tip</h4><p>${esc(o.styling_tip)}</p></div>
+            <div class="actions">
+              <a class="btn dark" href="${img(o.picture)}" download>save moodboard ↓</a>
+              <button class="btn" type="button" data-copy="${esc(o.title + "\n" + list)}">copy the list</button>
+            </div>
+          </div>
+        </div>
+      </article>`;
+  }).join("");
+
+  $("#results").innerHTML = `
+    <div class="section-title">
+      <h2>your <em>looks</em> ✦</h2>
+      <div class="actions">
+        <button class="btn dark" type="button" id="again">run it back ↻</button>
+        <button class="btn" type="button" id="edit">edit the brief</button>
+      </div>
+    </div>${r.vibe ? `<div class="vibe"><span class="sticker">vibe read ✦</span><span class="vibe-text">${esc(r.vibe)}</span></div>` : ""}${wx}${looks}`;
+  $("#again").onclick = () => $("#brief").requestSubmit();
+  $("#results").querySelectorAll("[data-unit]").forEach(b => b.onclick = () => {
+    unit = b.dataset.unit; unitPicked = true;
+    $("#results").querySelectorAll("[data-unit]").forEach(x => x.setAttribute("aria-pressed", x.dataset.unit === unit));
+    $('[data-u="temp_max"]').textContent = t(w, "temp_max") + "°";
+    $('[data-u="feels"]').textContent = feels(w);
+    $('[data-u="wind"]').textContent = wind(w);
+  });
+  $("#edit").onclick = () => { $("#brief").scrollIntoView({ behavior: "smooth" }); $("#occasion").focus({ preventScroll: true }); };
+  $("#results").querySelectorAll("[data-copy]").forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "copied ✓"; } catch { b.textContent = "couldn't copy"; }
+    setTimeout(() => b.textContent = "copy the list", 1600);
+  });
+  $("#results").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function renderError(msg) {
+  $("#results").innerHTML = `<div class="err" role="alert"><h2>fit crisis 😵‍💫</h2><pre>${esc(msg)}</pre>
+    <button class="btn dark" type="button" id="retry">try again ↻</button></div>`;
+  $("#retry").onclick = () => $("#brief").requestSubmit();
+  $("#results").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+updateWhen();
+</script>
+</body>
+</html>
