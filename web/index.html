@@ -951,7 +951,7 @@ function renderResult(r, req) {
       <h2>your <em>looks</em> ✦</h2>
       <div class="actions">
         <button class="btn dark" type="button" id="again">run it back ↻</button>
-        <button class="btn" type="button" id="edit">edit the brief</button>
+        <button class="btn" type="button" id="edit-brief">edit the brief</button>
       </div>
     </div>${r.vibe ? `<div class="vibe"><span class="sticker">vibe read ✦</span><span class="vibe-text">${esc(r.vibe)}</span></div>` : ""}${wx}${looks}`;
   $("#again").onclick = () => $("#brief").requestSubmit();
@@ -962,7 +962,7 @@ function renderResult(r, req) {
     $('[data-u="feels"]').textContent = feels(w);
     $('[data-u="wind"]').textContent = wind(w);
   });
-  $("#edit").onclick = () => { $("#brief").scrollIntoView({ behavior: "smooth" }); $("#occasion").focus({ preventScroll: true }); };
+  $("#edit-brief").onclick = () => { $("#brief").scrollIntoView({ behavior: "smooth" }); $("#occasion").focus({ preventScroll: true }); };
   $("#results").querySelectorAll("[data-copy]").forEach(b => b.onclick = async () => {
     try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "copied ✓"; } catch { b.textContent = "couldn't copy"; }
     setTimeout(() => b.textContent = "copy the list", 1600);
