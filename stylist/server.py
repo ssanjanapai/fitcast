@@ -138,6 +138,16 @@ class Handler(BaseHTTPRequestHandler):
             body = json.loads(self.rfile.read(min(length, 100_000)) or b"{}")
         except (ValueError, json.JSONDecodeError):
             return self._json(400, {"error": "Request body must be JSON."})
+        previous, change = None, str(body.get("change") or "").strip()[:300]
+        if body.get("previous"):  # a follow-up: the brief comes from the saved looks
+            if not change:
+                return self._json(400, {"error": "Tell me what to change."})
+            try:
+                previous = stylist.load_record(str(body["previous"]))
+            except stylist.StylistError as e:
+                return self._json(404, {"error": str(e)})
+            asked = previous["request"]
+            body = {**asked, "date": previous["date"], "closet": previous["closet"]}
         occasion = str(body.get("occasion", "")).strip()[:300]
         if not occasion:
             return self._json(400, {"error": "Tell me the occasion first."})
@@ -152,6 +162,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Connection", "close")
         self.end_headers()
         lock = threading.Lock()
+        presented = []  # the stylist presents again after fixing problems
 
         def emit(event: str, data):
             with lock:
@@ -173,10 +184,11 @@ class Handler(BaseHTTPRequestHandler):
                          for i in inp.get("item_ids", []) if i in catalog]
                 emit("step", {"kind": "look", "items": items})
             elif name == "present_outfits":
-                emit("step", {"kind": "final"})
+                emit("step", {"kind": "fix" if presented else "final"})
+                presented.append(True)
 
         try:
-            emit("step", {"kind": "start"})
+            emit("step", {"kind": "start", "change": change})
             record = stylist.recommend(
                 occasion=occasion,
                 location=str(body.get("location") or "New York, NY")[:100],
@@ -186,6 +198,8 @@ class Handler(BaseHTTPRequestHandler):
                 n_outfits=n,
                 on_step=on_step,
                 closet=closet,
+                previous=previous,
+                change=change,
             )
             emit("result", record)
         except stylist.StylistError as e:
