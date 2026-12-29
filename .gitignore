@@ -9,6 +9,9 @@ my_closet/
 # Generated looks
 outfits/
 
+# Raw eval runs (publish a RESULTS.md by copying it to evals/)
+evals/results/
+
 # OS / editor
 .DS_Store
 .vscode/
