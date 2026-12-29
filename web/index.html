@@ -246,6 +246,15 @@ dialog.edit::backdrop{background:rgba(18,18,18,.45)}
 .btn:hover{transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--ink)}
 .btn:active{transform:translate(3px,3px); box-shadow:1px 1px 0 var(--ink)}
 .btn.dark{background:var(--ink); color:var(--lime)}
+.tweak,.backstage{border:var(--border); border-radius:var(--radius); padding:22px 24px; margin-top:26px; background:#fff}
+.tweak{box-shadow:var(--shadow)}
+.tweak h3{margin:0 0 4px; font-size:30px; letter-spacing:-.04em}
+.tweak h3 em{font-family:var(--serif); font-weight:400}
+.tweak-row{display:flex; gap:12px; margin:14px 0; flex-wrap:wrap}
+.tweak-row input{flex:1 1 260px; min-width:0}
+.backstage summary{cursor:pointer; font-family:var(--mono); font-weight:600}
+.backstage ol{margin:14px 0; padding-left:22px; line-height:1.6}
+.backstage p{margin:0; font-family:var(--mono); font-size:13px; color:var(--muted)}
 
 .vibe{display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin:-6px 0 22px}
 .vibe .sticker{font-size:13px}
@@ -359,7 +368,7 @@ footer{border-top:var(--border); margin-top:30px; padding:18px 0 30px; display:f
       </div>
 
       <button class="go" id="go" type="submit"><span id="go-text">style me</span> <span class="spark">✦</span></button>
-      <p class="hint">takes about a minute · tap any chip again to unselect</p>
+      <p class="hint">usually takes 15–30 seconds · tap any chip again to unselect</p>
     </form>
   </section>
 
@@ -835,13 +844,20 @@ function feed(html, cls = "") {
 }
 const tick = t => `<span class="tick">${t}</span>`;
 
-$("#brief").addEventListener("submit", async e => {
+$("#brief").addEventListener("submit", e => {
   e.preventDefault();
   const occasion = $("#occasion").value.trim();
   if (!occasion) { const f = $("#occasion"); f.classList.remove("shake"); void f.offsetWidth; f.classList.add("shake"); f.focus(); f.placeholder = "tell me the plan first 👀"; return; }
 
   const body = { occasion, location: $("#location").value.trim() || "New York, NY", date: state.day,
                  time: state.time, notes: $("#notes").value.trim(), outfits: state.n, closet: state.closet };
+  style(body);
+});
+
+// body is a new brief, or { previous, change } to follow up on finished looks
+let lastRun;
+async function style(body) {
+  lastRun = body;
   $("#go").disabled = true; $("#go-text").textContent = "styling…";
   $("#results").innerHTML = ""; $("#feed").innerHTML = ""; $("#rack").innerHTML = "";
   $("#room").classList.add("on"); $("#room").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -874,10 +890,10 @@ $("#brief").addEventListener("submit", async e => {
     $("#room").classList.remove("on");
     $("#go").disabled = false; $("#go-text").textContent = "style me";
   }
-});
+}
 
 function onStep(s, seen) {
-  if (s.kind === "start") feed(`${tick("01")} pulling up your closet`);
+  if (s.kind === "start") feed(`${tick("01")} ${s.change ? `on it: “${esc(s.change)}”` : "pulling up your closet"}`);
   if (s.kind === "weather") feed(`${tick("02")} checking the sky over ${esc(s.location.split(",")[0])} ☁️`);
   if (s.kind === "look") {
     const fresh = s.items.filter(it => !seen.has(it.id)); fresh.forEach(it => seen.add(it.id));
@@ -887,6 +903,7 @@ function onStep(s, seen) {
       f.innerHTML = `<img src="${img(it.image)}" alt="${esc(it.name)}" title="${esc(it.name)}">`; $("#rack").append(f);
     });
   }
+  if (s.kind === "fix") feed(`${tick("✎")} catching a mistake and fixing it`);
   if (s.kind === "final") feed(`${tick("04")} steaming the final looks ✨`);
 }
 
@@ -953,7 +970,10 @@ function renderResult(r, req) {
         <button class="btn dark" type="button" id="again">run it back ↻</button>
         <button class="btn" type="button" id="edit-brief">edit the brief</button>
       </div>
-    </div>${r.vibe ? `<div class="vibe"><span class="sticker">vibe read ✦</span><span class="vibe-text">${esc(r.vibe)}</span></div>` : ""}${wx}${looks}`;
+    </div>${r.vibe ? `<div class="vibe"><span class="sticker">vibe read ✦</span><span class="vibe-text">${esc(r.vibe)}</span></div>` : ""}${wx}${looks}${tweakBox(r)}${backstage(r)}`;
+  const tweak = change => { change = change.trim(); if (change) style({ previous: r.id, change }); else $("#tweak").focus(); };
+  $("#tweak-form").onsubmit = e => { e.preventDefault(); tweak($("#tweak").value); };
+  $("#results").querySelectorAll("[data-tweak]").forEach(b => b.onclick = () => tweak(b.dataset.tweak));
   $("#again").onclick = () => $("#brief").requestSubmit();
   $("#results").querySelectorAll("[data-unit]").forEach(b => b.onclick = () => {
     unit = b.dataset.unit; unitPicked = true;
@@ -970,10 +990,35 @@ function renderResult(r, req) {
   $("#results").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
+/* ---------- follow-ups and what the agent did ---------- */
+const TWEAKS = ["swap the shoes in look 1", "make look 1 dressier", "I run cold, add a layer", "no jewelry"];
+const tweakBox = r => `
+  <form class="tweak" id="tweak-form">
+    <h3>almost <em>there?</em></h3>
+    <label for="tweak">Say what to change. Everything else stays.</label>
+    <div class="tweak-row"><input type="text" id="tweak" maxlength="300" autocomplete="off" placeholder="swap the bag in look 2…">
+      <button class="btn dark" type="submit">tweak it ✦</button></div>
+    <div class="chips">${TWEAKS.map(x => `<button class="chip small" type="button" data-tweak="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+  </form>`;
+
+function backstage(r) {
+  const s = r.stats, c = r.checks; if (!s || !c) return "";
+  const steps = [];
+  if (r.changes) steps.push(`Follow-up: “${esc(r.changes.at(-1))}”`);
+  if (r.weather) steps.push(`${r.changes ? "Used" : "Looked up"} the forecast for ${esc(r.weather.place)}, ${r.weather.start_hour}:00–${r.weather.end_hour}:00`);
+  if (r.photos_viewed) steps.push(`Looked at ${r.photos_viewed} closet photo${r.photos_viewed === 1 ? "" : "s"}`);
+  c.sent_back.forEach(ps => steps.push(`Outfit rules sent the looks back:<ul>${ps.map(p => `<li>${esc(p)}</li>`).join("")}</ul>`));
+  steps.push(c.unresolved.length ? `Shown with open points:<ul>${c.unresolved.map(p => `<li>${esc(p)}</li>`).join("")}</ul>`
+    : c.sent_back.length ? "Fixed, and passed every outfit rule" : "Passed every outfit rule on the first try");
+  const cached = s.input_tokens ? Math.round(100 * s.cached_tokens / s.input_tokens) : 0;
+  return `<details class="backstage"><summary>behind the scenes</summary><ol>${steps.map(x => `<li>${x}</li>`).join("")}</ol>
+    <p>${s.model_calls} model calls · ${s.seconds}s · ${s.input_tokens.toLocaleString()} tokens in (${cached}% cached) · ${s.output_tokens.toLocaleString()} out · $${s.cost.toFixed(3)}</p></details>`;
+}
+
 function renderError(msg) {
   $("#results").innerHTML = `<div class="err" role="alert"><h2>fit crisis 😵‍💫</h2><pre>${esc(msg)}</pre>
     <button class="btn dark" type="button" id="retry">try again ↻</button></div>`;
-  $("#retry").onclick = () => $("#brief").requestSubmit();
+  $("#retry").onclick = () => lastRun ? style(lastRun) : $("#brief").requestSubmit();
   $("#results").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
